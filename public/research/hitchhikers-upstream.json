@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "883005cebbbe0c5ac133c4534a43c043b82de414",
-  "previousSha": "91a62de9d91586cc33813ccdfe74a2e99aa4c598",
-  "checkedAt": "2026-11-30T13:23:12+00:00",
-  "sourceCommitAt": "2026-11-30T06:47:38Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/91a62de9d91586cc33813ccdfe74a2e99aa4c598...883005cebbbe0c5ac133c4534a43c043b82de414",
+  "upstreamSha": "414dd86616b76cece038450aefc79c858260c01e",
+  "previousSha": "883005cebbbe0c5ac133c4534a43c043b82de414",
+  "checkedAt": "2026-12-01T23:04:14+00:00",
+  "sourceCommitAt": "2026-12-01T07:37:46Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/883005cebbbe0c5ac133c4534a43c043b82de414...414dd86616b76cece038450aefc79c858260c01e",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/883005cebbbe0c5ac133c4534a43c043b82de414/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/414dd86616b76cece038450aefc79c858260c01e/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -30,23 +30,39 @@
   ],
   "changed": [
     {
-      "atSha": "883005cebbbe0c5ac133c4534a43c043b82de414",
-      "path": "source-notes/blog-openai-gpt-6-cyber-aligned-security-agents.md",
+      "atSha": "414dd86616b76cece038450aefc79c858260c01e",
+      "path": "source-notes/blog-openai-cultfit-codex-case-study.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/883005cebbbe0c5ac133c4534a43c043b82de414/source-notes/blog-openai-gpt-6-cyber-aligned-security-agents.md",
-      "detectedAt": "2026-11-30T13:23:12+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/414dd86616b76cece038450aefc79c858260c01e/source-notes/blog-openai-cultfit-codex-case-study.md",
+      "detectedAt": "2026-12-01T23:04:14+00:00"
     },
     {
-      "atSha": "883005cebbbe0c5ac133c4534a43c043b82de414",
+      "atSha": "414dd86616b76cece038450aefc79c858260c01e",
       "path": "registry/trusted-feeds-state.json",
       "change": "modified",
       "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/883005cebbbe0c5ac133c4534a43c043b82de414/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-11-30T13:23:12+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/414dd86616b76cece038450aefc79c858260c01e/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-01T23:04:14+00:00"
     }
   ],
   "events": [
+    {
+      "atSha": "414dd86616b76cece038450aefc79c858260c01e",
+      "path": "source-notes/blog-openai-cultfit-codex-case-study.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/414dd86616b76cece038450aefc79c858260c01e/source-notes/blog-openai-cultfit-codex-case-study.md",
+      "detectedAt": "2026-12-01T23:04:14+00:00"
+    },
+    {
+      "atSha": "414dd86616b76cece038450aefc79c858260c01e",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/414dd86616b76cece038450aefc79c858260c01e/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-01T23:04:14+00:00"
+    },
     {
       "atSha": "883005cebbbe0c5ac133c4534a43c043b82de414",
       "path": "source-notes/blog-openai-gpt-6-cyber-aligned-security-agents.md",
@@ -670,22 +686,6 @@
       "priority": 60,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/5c5736c78a55899447e68f3cfaf0a74ea156cc13/registry/trusted-feeds-state.json",
       "detectedAt": "2026-11-11T09:15:19+00:00"
-    },
-    {
-      "atSha": "fa5745a7474fecd3158aa8bb4e75dc6b22bdffae",
-      "path": "source-notes/blog-simonwillison-details-summary-pr-descriptions.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/fa5745a7474fecd3158aa8bb4e75dc6b22bdffae/source-notes/blog-simonwillison-details-summary-pr-descriptions.md",
-      "detectedAt": "2026-11-10T16:22:55+00:00"
-    },
-    {
-      "atSha": "fa5745a7474fecd3158aa8bb4e75dc6b22bdffae",
-      "path": "source-notes/blog-sourcegraph-ship-show-ask-pr-routing.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/fa5745a7474fecd3158aa8bb4e75dc6b22bdffae/source-notes/blog-sourcegraph-ship-show-ask-pr-routing.md",
-      "detectedAt": "2026-11-10T16:22:55+00:00"
     }
   ],
   "relevantCount": 2,

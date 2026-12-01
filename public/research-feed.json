@@ -36,8 +36,38 @@
       "status": "live"
     }
   ],
-  "updatedAt": "2026-11-30T17:01:33.191128+00:00",
+  "updatedAt": "2026-12-01T23:58:10.322002+00:00",
   "items": [
+    {
+      "source": "Unit 42",
+      "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+      "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
+      "date": "2026-12-01T23:00:43+00:00"
+    },
+    {
+      "source": "Unit 42",
+      "title": "Black October and This Moment in Cybersecurity",
+      "url": "https://unit42.paloaltonetworks.com/black-october/",
+      "date": "2026-12-01T21:45:59+00:00"
+    },
+    {
+      "source": "Trail of Bits",
+      "title": "Answering your questions about Anthropic's lattice cryptography results",
+      "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+      "date": "2026-12-01T18:30:00+00:00"
+    },
+    {
+      "source": "Cloudflare",
+      "title": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "date": "2026-12-01T01:04:14+00:00"
+    },
+    {
+      "source": "Unit 42",
+      "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+      "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+      "date": "2026-11-30T22:00:04+00:00"
+    },
     {
       "source": "PortSwigger Research",
       "title": "The bug bounty website that tried to hack me",
@@ -69,22 +99,10 @@
       "date": "2026-11-24T23:00:14+00:00"
     },
     {
-      "source": "Unit 42",
-      "title": "Recent Trends and Tactics of Agentic AI Attacks",
-      "url": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/",
-      "date": "2026-11-24T15:00:19+00:00"
-    },
-    {
       "source": "Cloudflare",
       "title": "Probing DNS at Cloudflare",
       "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
       "date": "2026-11-23T14:00:00+00:00"
-    },
-    {
-      "source": "Unit 42",
-      "title": "Dialing for Data: Inside the Com’s High-Profile Heists",
-      "url": "https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/",
-      "date": "2026-11-20T22:00:25+00:00"
     },
     {
       "source": "Cloudflare",
@@ -99,12 +117,6 @@
       "date": "2026-11-20T20:00:45+00:00"
     },
     {
-      "source": "Cloudflare",
-      "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
-      "url": "https://blog.cloudflare.com/nginx2root/",
-      "date": "2026-11-20T01:58:29+00:00"
-    },
-    {
       "source": "PortSwigger Research",
       "title": "Achieving the impossible: XSS in innerHTML without equals",
       "url": "https://portswigger.net/research/achieving-the-impossible-xss-in-innerhtml-without-equals",
@@ -115,12 +127,6 @@
       "title": "LABScon26 Replay | Governing Just-in-Time Intelligence: AI, Dual-Use Capabilities, and the Limits of Guardrails",
       "url": "https://www.sentinelone.com/labs/labscon26-replay-governing-just-in-time-intelligence-ai-dual-use-capabilities-and-the-limits-of-guardrails/",
       "date": "2026-11-18T14:00:00+00:00"
-    },
-    {
-      "source": "Unit 42",
-      "title": "Borrowed Code, Real Consequences: What OPTIMJACK Teaches Us",
-      "url": "https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/",
-      "date": "2026-11-17T20:43:14+00:00"
     },
     {
       "source": "SentinelLABS",
@@ -187,12 +193,6 @@
       "title": "Your AI agent fixed the bug, but what else did it change?",
       "url": "https://blog.trailofbits.com/2026/10/21/your-ai-agent-fixed-the-bug-but-what-else-did-it-change/",
       "date": "2026-10-21T15:00:00+00:00"
-    },
-    {
-      "source": "Trail of Bits",
-      "title": "Package managers have an integrity problem",
-      "url": "https://blog.trailofbits.com/2026/10/14/package-managers-have-an-integrity-problem/",
-      "date": "2026-10-14T11:00:00+00:00"
     },
     {
       "source": "watchTowr Labs",

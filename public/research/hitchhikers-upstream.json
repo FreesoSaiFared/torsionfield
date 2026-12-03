@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8",
-  "previousSha": "414dd86616b76cece038450aefc79c858260c01e",
-  "checkedAt": "2026-12-02T18:09:55+00:00",
-  "sourceCommitAt": "2026-12-02T07:35:44Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/414dd86616b76cece038450aefc79c858260c01e...900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8",
+  "upstreamSha": "f3edee7d317e8e2afdef3ac830e88a7bb05c62c7",
+  "previousSha": "900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8",
+  "checkedAt": "2026-12-03T19:55:52+00:00",
+  "sourceCommitAt": "2026-12-03T08:36:31Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8...f3edee7d317e8e2afdef3ac830e88a7bb05c62c7",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f3edee7d317e8e2afdef3ac830e88a7bb05c62c7/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -30,31 +30,39 @@
   ],
   "changed": [
     {
-      "atSha": "900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8",
-      "path": "source-notes/blog-openai-biobasicsbench-wet-lab.md",
+      "atSha": "f3edee7d317e8e2afdef3ac830e88a7bb05c62c7",
+      "path": "source-notes/blog-ghaw-agent-of-the-day-2026-12-02.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8/source-notes/blog-openai-biobasicsbench-wet-lab.md",
-      "detectedAt": "2026-12-02T18:09:55+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f3edee7d317e8e2afdef3ac830e88a7bb05c62c7/source-notes/blog-ghaw-agent-of-the-day-2026-12-02.md",
+      "detectedAt": "2026-12-03T19:55:52+00:00"
     },
     {
-      "atSha": "900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8",
-      "path": "source-notes/blog-sourcegraph-dorfman-find-and-migrate-rsa.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8/source-notes/blog-sourcegraph-dorfman-find-and-migrate-rsa.md",
-      "detectedAt": "2026-12-02T18:09:55+00:00"
-    },
-    {
-      "atSha": "900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8",
+      "atSha": "f3edee7d317e8e2afdef3ac830e88a7bb05c62c7",
       "path": "registry/trusted-feeds-state.json",
       "change": "modified",
       "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-02T18:09:55+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f3edee7d317e8e2afdef3ac830e88a7bb05c62c7/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-03T19:55:52+00:00"
     }
   ],
   "events": [
+    {
+      "atSha": "f3edee7d317e8e2afdef3ac830e88a7bb05c62c7",
+      "path": "source-notes/blog-ghaw-agent-of-the-day-2026-12-02.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f3edee7d317e8e2afdef3ac830e88a7bb05c62c7/source-notes/blog-ghaw-agent-of-the-day-2026-12-02.md",
+      "detectedAt": "2026-12-03T19:55:52+00:00"
+    },
+    {
+      "atSha": "f3edee7d317e8e2afdef3ac830e88a7bb05c62c7",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f3edee7d317e8e2afdef3ac830e88a7bb05c62c7/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-03T19:55:52+00:00"
+    },
     {
       "atSha": "900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8",
       "path": "source-notes/blog-openai-biobasicsbench-wet-lab.md",
@@ -678,25 +686,9 @@
       "priority": 70,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/5c5736c78a55899447e68f3cfaf0a74ea156cc13/source-notes/blog-anthropic-claude-fable-and-mythos-5-2.md",
       "detectedAt": "2026-11-11T09:15:19+00:00"
-    },
-    {
-      "atSha": "5c5736c78a55899447e68f3cfaf0a74ea156cc13",
-      "path": "source-notes/blog-claude-dev-osmani-which-claude-model-to-build-with.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/5c5736c78a55899447e68f3cfaf0a74ea156cc13/source-notes/blog-claude-dev-osmani-which-claude-model-to-build-with.md",
-      "detectedAt": "2026-11-11T09:15:19+00:00"
-    },
-    {
-      "atSha": "5c5736c78a55899447e68f3cfaf0a74ea156cc13",
-      "path": "source-notes/blog-fowler-prakash-long-horizon-agents-durable-execution.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/5c5736c78a55899447e68f3cfaf0a74ea156cc13/source-notes/blog-fowler-prakash-long-horizon-agents-durable-execution.md",
-      "detectedAt": "2026-11-11T09:15:19+00:00"
     }
   ],
-  "relevantCount": 3,
+  "relevantCount": 2,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

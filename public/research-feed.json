@@ -36,8 +36,20 @@
       "status": "live"
     }
   ],
-  "updatedAt": "2026-12-03T05:09:53.478510+00:00",
+  "updatedAt": "2026-12-04T06:01:23.341717+00:00",
   "items": [
+    {
+      "source": "Unit 42",
+      "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+      "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+      "date": "2026-12-03T23:00:13+00:00"
+    },
+    {
+      "source": "Cloudflare",
+      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "date": "2026-12-03T12:13:29+00:00"
+    },
     {
       "source": "Unit 42",
       "title": "Perspectives on the Cryptographic Threat Horizon",
@@ -76,8 +88,8 @@
     },
     {
       "source": "Unit 42",
-      "title": "A Tipping Point: Incident Response and  This Moment in Cybersecurity",
-      "url": "https://unit42.paloaltonetworks.com/black-october/",
+      "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+      "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
       "date": "2026-12-01T21:45:59+00:00"
     },
     {
@@ -91,12 +103,6 @@
       "title": "Post-quantum cryptography is still safe",
       "url": "https://blog.cloudflare.com/pq-is-still-safe/",
       "date": "2026-12-01T01:04:14+00:00"
-    },
-    {
-      "source": "Unit 42",
-      "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
-      "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
-      "date": "2026-11-30T22:00:04+00:00"
     },
     {
       "source": "PortSwigger Research",
@@ -121,12 +127,6 @@
       "title": "Probing DNS at Cloudflare",
       "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
       "date": "2026-11-23T14:00:00+00:00"
-    },
-    {
-      "source": "Cloudflare",
-      "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-      "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
-      "date": "2026-11-20T20:24:38+00:00"
     },
     {
       "source": "PortSwigger Research",

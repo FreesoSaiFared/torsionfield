@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "48758c220cd40f01aab2985d5a5e8269cac703a4",
-  "previousSha": "f3edee7d317e8e2afdef3ac830e88a7bb05c62c7",
-  "checkedAt": "2026-12-04T10:13:22+00:00",
-  "sourceCommitAt": "2026-12-04T07:27:06Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/f3edee7d317e8e2afdef3ac830e88a7bb05c62c7...48758c220cd40f01aab2985d5a5e8269cac703a4",
+  "upstreamSha": "340b69fd7c7c9e7228e67cfd66d807595f3ccd70",
+  "previousSha": "48758c220cd40f01aab2985d5a5e8269cac703a4",
+  "checkedAt": "2026-12-05T10:33:04+00:00",
+  "sourceCommitAt": "2026-12-05T07:23:36Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/48758c220cd40f01aab2985d5a5e8269cac703a4...340b69fd7c7c9e7228e67cfd66d807595f3ccd70",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/48758c220cd40f01aab2985d5a5e8269cac703a4/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/340b69fd7c7c9e7228e67cfd66d807595f3ccd70/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -30,23 +30,55 @@
   ],
   "changed": [
     {
-      "atSha": "48758c220cd40f01aab2985d5a5e8269cac703a4",
-      "path": "source-notes/blog-google-agent-anomaly-detection-token-misuse.md",
+      "atSha": "340b69fd7c7c9e7228e67cfd66d807595f3ccd70",
+      "path": "source-notes/blog-anthropic-honeytokens-containing-agents.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/48758c220cd40f01aab2985d5a5e8269cac703a4/source-notes/blog-google-agent-anomaly-detection-token-misuse.md",
-      "detectedAt": "2026-12-04T10:13:22+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/340b69fd7c7c9e7228e67cfd66d807595f3ccd70/source-notes/blog-anthropic-honeytokens-containing-agents.md",
+      "detectedAt": "2026-12-05T10:33:04+00:00"
     },
     {
-      "atSha": "48758c220cd40f01aab2985d5a5e8269cac703a4",
+      "atSha": "340b69fd7c7c9e7228e67cfd66d807595f3ccd70",
+      "path": "source-notes/blog-sourcegraph-nicolae-mcp-server-user-experience.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/340b69fd7c7c9e7228e67cfd66d807595f3ccd70/source-notes/blog-sourcegraph-nicolae-mcp-server-user-experience.md",
+      "detectedAt": "2026-12-05T10:33:04+00:00"
+    },
+    {
+      "atSha": "340b69fd7c7c9e7228e67cfd66d807595f3ccd70",
       "path": "registry/trusted-feeds-state.json",
       "change": "modified",
       "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/48758c220cd40f01aab2985d5a5e8269cac703a4/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-04T10:13:22+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/340b69fd7c7c9e7228e67cfd66d807595f3ccd70/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-05T10:33:04+00:00"
     }
   ],
   "events": [
+    {
+      "atSha": "340b69fd7c7c9e7228e67cfd66d807595f3ccd70",
+      "path": "source-notes/blog-anthropic-honeytokens-containing-agents.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/340b69fd7c7c9e7228e67cfd66d807595f3ccd70/source-notes/blog-anthropic-honeytokens-containing-agents.md",
+      "detectedAt": "2026-12-05T10:33:04+00:00"
+    },
+    {
+      "atSha": "340b69fd7c7c9e7228e67cfd66d807595f3ccd70",
+      "path": "source-notes/blog-sourcegraph-nicolae-mcp-server-user-experience.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/340b69fd7c7c9e7228e67cfd66d807595f3ccd70/source-notes/blog-sourcegraph-nicolae-mcp-server-user-experience.md",
+      "detectedAt": "2026-12-05T10:33:04+00:00"
+    },
+    {
+      "atSha": "340b69fd7c7c9e7228e67cfd66d807595f3ccd70",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/340b69fd7c7c9e7228e67cfd66d807595f3ccd70/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-05T10:33:04+00:00"
+    },
     {
       "atSha": "48758c220cd40f01aab2985d5a5e8269cac703a4",
       "path": "source-notes/blog-google-agent-anomaly-detection-token-misuse.md",
@@ -662,33 +694,9 @@
       "priority": 70,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/c1bac9c1f16bf076299942ad3a1fef6e54a56b03/source-notes/failure-railway-october-build-escape-to-kms-decrypt.md",
       "detectedAt": "2026-11-13T10:50:18+00:00"
-    },
-    {
-      "atSha": "c1bac9c1f16bf076299942ad3a1fef6e54a56b03",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/c1bac9c1f16bf076299942ad3a1fef6e54a56b03/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-11-13T10:50:18+00:00"
-    },
-    {
-      "atSha": "96fc781456beb8e74c8e34e85299284e96a45e60",
-      "path": "source-notes/blog-anthropic-curative-gwen-provider-contracts-agents.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/96fc781456beb8e74c8e34e85299284e96a45e60/source-notes/blog-anthropic-curative-gwen-provider-contracts-agents.md",
-      "detectedAt": "2026-11-12T07:00:27+00:00"
-    },
-    {
-      "atSha": "96fc781456beb8e74c8e34e85299284e96a45e60",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/96fc781456beb8e74c8e34e85299284e96a45e60/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-11-12T07:00:27+00:00"
     }
   ],
-  "relevantCount": 2,
+  "relevantCount": 3,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

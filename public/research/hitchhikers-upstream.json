@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
-  "previousSha": "a6727dde6fa7bf50df1f22accec7b390b01fe94a",
-  "checkedAt": "2026-12-06T08:45:48+00:00",
-  "sourceCommitAt": "2026-12-06T08:31:12Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/a6727dde6fa7bf50df1f22accec7b390b01fe94a...07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
+  "upstreamSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+  "previousSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
+  "checkedAt": "2026-12-06T17:48:26+00:00",
+  "sourceCommitAt": "2026-12-06T17:27:25Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/07a6bce6c351fd6ee6c12d55f96c9529f24a478e...b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -30,159 +30,527 @@
   ],
   "changed": [
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
       "path": "guide/06-security-threat-model.md",
-      "change": "modified",
+      "change": "removed",
       "priority": 95,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/guide/06-security-threat-model.md",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/guide/06-security-threat-model.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
       "path": "CONTRADICTIONS.md",
       "change": "modified",
       "priority": 94,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/CONTRADICTIONS.md",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/CONTRADICTIONS.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
       "path": "guide/03-verification.md",
-      "change": "modified",
+      "change": "removed",
       "priority": 92,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/guide/03-verification.md",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/guide/03-verification.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
       "path": "agents/README.md",
       "change": "modified",
       "priority": 90,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/agents/README.md",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/agents/README.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "agents/SMITH.md",
+      "change": "modified",
+      "priority": 88,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/agents/SMITH.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "agents/GARDENER.md",
+      "change": "modified",
+      "priority": 84,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/agents/GARDENER.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
       "path": "agents/BARD.md",
-      "change": "added",
+      "change": "modified",
       "priority": 78,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/agents/BARD.md",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/agents/BARD.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
-      "path": ".github/workflows/bard-video.yml",
-      "change": "added",
-      "priority": 73,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/.github/workflows/bard-video.yml",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "agents/HERALD.md",
+      "change": "modified",
+      "priority": 78,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/agents/HERALD.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
       "path": ".github/workflows/contradiction-resolver.yml",
       "change": "modified",
       "priority": 73,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/.github/workflows/contradiction-resolver.yml",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/.github/workflows/contradiction-resolver.yml",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
-      "path": "source-notes/blog-anthropic-claude-duet-safety-privacy-security.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-anthropic-claude-duet-safety-privacy-security.md",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": ".github/workflows/gardener.yml",
+      "change": "modified",
+      "priority": 73,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/.github/workflows/gardener.yml",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
-      "path": "source-notes/blog-ghaw-agent-of-the-day-2026-10-23.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-ghaw-agent-of-the-day-2026-10-23.md",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": ".github/workflows/scribe.yml",
+      "change": "modified",
+      "priority": 73,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/.github/workflows/scribe.yml",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
-      "path": "source-notes/blog-latentspace-anthropic-dynamic-workflows-aie-nyc.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-latentspace-anthropic-dynamic-workflows-aie-nyc.md",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": ".github/workflows/smith-on-source-merge.yml",
+      "change": "modified",
+      "priority": 73,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/.github/workflows/smith-on-source-merge.yml",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
-      "path": "source-notes/blog-latentspace-lovable-agent-usable-apps.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-latentspace-lovable-agent-usable-apps.md",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": ".github/workflows/smith-rework.yml",
+      "change": "modified",
+      "priority": 73,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/.github/workflows/smith-rework.yml",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
-      "path": "source-notes/blog-openai-asana-browser-agent-cost.md",
-      "change": "added",
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-anthropic-carta-healthcare-context-engineering.md",
+      "change": "modified",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-openai-asana-browser-agent-cost.md",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-carta-healthcare-context-engineering.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
-      "path": "source-notes/blog-openai-block-ai-powered-security.md",
-      "change": "added",
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-anthropic-claude-code-auto-mode.md",
+      "change": "modified",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-openai-block-ai-powered-security.md",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-claude-code-auto-mode.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
-      "path": "source-notes/blog-openai-safety-cases-frontier-training.md",
-      "change": "added",
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-anthropic-claude-managed-agents.md",
+      "change": "modified",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-openai-safety-cases-frontier-training.md",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-claude-managed-agents.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
-      "path": "source-notes/blog-simonwillison-battle-drones-rts.md",
-      "change": "added",
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-anthropic-harness-long-running.md",
+      "change": "modified",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-simonwillison-battle-drones-rts.md",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-harness-long-running.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
-      "path": "source-notes/blog-simonwillison-navier-stokes-data-use.md",
-      "change": "added",
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-anthropic-harnessing-claude-intelligence.md",
+      "change": "modified",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-simonwillison-navier-stokes-data-use.md",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-harnessing-claude-intelligence.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
-      "path": "source-notes/blog-vercel-ai-sdk-harness-subscription-auth.md",
-      "change": "added",
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-anthropic-multi-agent-coordination-patterns.md",
+      "change": "modified",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-vercel-ai-sdk-harness-subscription-auth.md",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-multi-agent-coordination-patterns.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
-      "path": "source-notes/discussion-latentspace-thariq-claude-code-next-era.md",
-      "change": "added",
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-anthropic-seeing-like-an-agent.md",
+      "change": "modified",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/discussion-latentspace-thariq-claude-code-next-era.md",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-seeing-like-an-agent.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     },
     {
-      "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
-      "path": "source-notes/docs-github-copilot-jetbrains-managed-default-model-mcp-startup-oct2026.md",
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-cursor-multi-agent-kernels.md",
+      "change": "modified",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-cursor-multi-agent-kernels.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-cursor-self-hosted-cloud-agents.md",
+      "change": "modified",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-cursor-self-hosted-cloud-agents.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-openai-upwork-ai-effect-freelance-work.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/docs-github-copilot-jetbrains-managed-default-model-mcp-startup-oct2026.md",
-      "detectedAt": "2026-12-06T08:45:48+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-openai-upwork-ai-effect-freelance-work.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/docs-claude-code-agent-teams.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/docs-claude-code-agent-teams.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/docs-claude-code-context-window.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/docs-claude-code-context-window.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/docs-claude-code-hooks-reference.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/docs-claude-code-hooks-reference.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/docs-claude-code-memory-and-instruction-files.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/docs-claude-code-memory-and-instruction-files.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/docs-claude-code-model-config-context-window.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/docs-claude-code-model-config-context-window.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/docs-claude-code-prompt-caching.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/docs-claude-code-prompt-caching.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/failure-alex000kim-claudecode-source-leak.md",
+      "change": "modified",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/failure-alex000kim-claudecode-source-leak.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
     }
   ],
   "events": [
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "guide/06-security-threat-model.md",
+      "change": "removed",
+      "priority": 95,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/guide/06-security-threat-model.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "CONTRADICTIONS.md",
+      "change": "modified",
+      "priority": 94,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/CONTRADICTIONS.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "guide/03-verification.md",
+      "change": "removed",
+      "priority": 92,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/guide/03-verification.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "agents/README.md",
+      "change": "modified",
+      "priority": 90,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/agents/README.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "agents/SMITH.md",
+      "change": "modified",
+      "priority": 88,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/agents/SMITH.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "agents/GARDENER.md",
+      "change": "modified",
+      "priority": 84,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/agents/GARDENER.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "agents/BARD.md",
+      "change": "modified",
+      "priority": 78,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/agents/BARD.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "agents/HERALD.md",
+      "change": "modified",
+      "priority": 78,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/agents/HERALD.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": ".github/workflows/contradiction-resolver.yml",
+      "change": "modified",
+      "priority": 73,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/.github/workflows/contradiction-resolver.yml",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": ".github/workflows/gardener.yml",
+      "change": "modified",
+      "priority": 73,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/.github/workflows/gardener.yml",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": ".github/workflows/scribe.yml",
+      "change": "modified",
+      "priority": 73,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/.github/workflows/scribe.yml",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": ".github/workflows/smith-on-source-merge.yml",
+      "change": "modified",
+      "priority": 73,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/.github/workflows/smith-on-source-merge.yml",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": ".github/workflows/smith-rework.yml",
+      "change": "modified",
+      "priority": 73,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/.github/workflows/smith-rework.yml",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-anthropic-carta-healthcare-context-engineering.md",
+      "change": "modified",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-carta-healthcare-context-engineering.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-anthropic-claude-code-auto-mode.md",
+      "change": "modified",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-claude-code-auto-mode.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-anthropic-claude-managed-agents.md",
+      "change": "modified",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-claude-managed-agents.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-anthropic-harness-long-running.md",
+      "change": "modified",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-harness-long-running.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-anthropic-harnessing-claude-intelligence.md",
+      "change": "modified",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-harnessing-claude-intelligence.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-anthropic-multi-agent-coordination-patterns.md",
+      "change": "modified",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-multi-agent-coordination-patterns.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-anthropic-seeing-like-an-agent.md",
+      "change": "modified",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-seeing-like-an-agent.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-cursor-multi-agent-kernels.md",
+      "change": "modified",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-cursor-multi-agent-kernels.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-cursor-self-hosted-cloud-agents.md",
+      "change": "modified",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-cursor-self-hosted-cloud-agents.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/blog-openai-upwork-ai-effect-freelance-work.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-openai-upwork-ai-effect-freelance-work.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/docs-claude-code-agent-teams.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/docs-claude-code-agent-teams.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/docs-claude-code-context-window.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/docs-claude-code-context-window.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/docs-claude-code-hooks-reference.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/docs-claude-code-hooks-reference.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/docs-claude-code-memory-and-instruction-files.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/docs-claude-code-memory-and-instruction-files.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/docs-claude-code-model-config-context-window.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/docs-claude-code-model-config-context-window.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/docs-claude-code-prompt-caching.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/docs-claude-code-prompt-caching.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/failure-alex000kim-claudecode-source-leak.md",
+      "change": "modified",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/failure-alex000kim-claudecode-source-leak.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/paper-chou-developers-as-managers-of-ai-agents-shadowing.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/paper-chou-developers-as-managers-of-ai-agents-shadowing.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/paper-khatri-do-context-files-help-coding-agents.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/paper-khatri-do-context-files-help-coding-agents.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/paper-murphy-hill-microsoft-cli-agents-adoption-impact.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/paper-murphy-hill-microsoft-cli-agents-adoption-impact.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "source-notes/paper-pereira-cr-bench-v2-ai-code-review-agents.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/paper-pereira-cr-bench-v2-ai-code-review-agents.md",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
+    {
+      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
+      "path": "scripts/check_chapter_source_cap.py",
+      "change": "modified",
+      "priority": 66,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/scripts/check_chapter_source_cap.py",
+      "detectedAt": "2026-12-06T17:48:26+00:00"
+    },
     {
       "atSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
       "path": "guide/06-security-threat-model.md",
@@ -542,289 +910,9 @@
       "priority": 70,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a6727dde6fa7bf50df1f22accec7b390b01fe94a/source-notes/blog-openai-australia-incident.md",
       "detectedAt": "2026-12-06T00:55:05+00:00"
-    },
-    {
-      "atSha": "a6727dde6fa7bf50df1f22accec7b390b01fe94a",
-      "path": "source-notes/blog-openai-securing-frontier-training-environment.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a6727dde6fa7bf50df1f22accec7b390b01fe94a/source-notes/blog-openai-securing-frontier-training-environment.md",
-      "detectedAt": "2026-12-06T00:55:05+00:00"
-    },
-    {
-      "atSha": "a6727dde6fa7bf50df1f22accec7b390b01fe94a",
-      "path": "source-notes/blog-simonwillison-glm51.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a6727dde6fa7bf50df1f22accec7b390b01fe94a/source-notes/blog-simonwillison-glm51.md",
-      "detectedAt": "2026-12-06T00:55:05+00:00"
-    },
-    {
-      "atSha": "a6727dde6fa7bf50df1f22accec7b390b01fe94a",
-      "path": "source-notes/discussion-hn-agentic-coding-jobs.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a6727dde6fa7bf50df1f22accec7b390b01fe94a/source-notes/discussion-hn-agentic-coding-jobs.md",
-      "detectedAt": "2026-12-06T00:55:05+00:00"
-    },
-    {
-      "atSha": "a6727dde6fa7bf50df1f22accec7b390b01fe94a",
-      "path": "source-notes/discussion-hn-ttal-multiagent-factory.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a6727dde6fa7bf50df1f22accec7b390b01fe94a/source-notes/discussion-hn-ttal-multiagent-factory.md",
-      "detectedAt": "2026-12-06T00:55:05+00:00"
-    },
-    {
-      "atSha": "a6727dde6fa7bf50df1f22accec7b390b01fe94a",
-      "path": "source-notes/failure-alex000kim-claudecode-source-leak.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a6727dde6fa7bf50df1f22accec7b390b01fe94a/source-notes/failure-alex000kim-claudecode-source-leak.md",
-      "detectedAt": "2026-12-06T00:55:05+00:00"
-    },
-    {
-      "atSha": "a6727dde6fa7bf50df1f22accec7b390b01fe94a",
-      "path": "source-notes/failure-beads-background-daemon.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a6727dde6fa7bf50df1f22accec7b390b01fe94a/source-notes/failure-beads-background-daemon.md",
-      "detectedAt": "2026-12-06T00:55:05+00:00"
-    },
-    {
-      "atSha": "a6727dde6fa7bf50df1f22accec7b390b01fe94a",
-      "path": "source-notes/failure-cursor-pro-silent-billing-switch.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a6727dde6fa7bf50df1f22accec7b390b01fe94a/source-notes/failure-cursor-pro-silent-billing-switch.md",
-      "detectedAt": "2026-12-06T00:55:05+00:00"
-    },
-    {
-      "atSha": "a6727dde6fa7bf50df1f22accec7b390b01fe94a",
-      "path": "source-notes/failure-cursor-ultra-billing-cache-explosion.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a6727dde6fa7bf50df1f22accec7b390b01fe94a/source-notes/failure-cursor-ultra-billing-cache-explosion.md",
-      "detectedAt": "2026-12-06T00:55:05+00:00"
-    },
-    {
-      "atSha": "a6727dde6fa7bf50df1f22accec7b390b01fe94a",
-      "path": "source-notes/failure-htdt-godogen-game-generation.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a6727dde6fa7bf50df1f22accec7b390b01fe94a/source-notes/failure-htdt-godogen-game-generation.md",
-      "detectedAt": "2026-12-06T00:55:05+00:00"
-    },
-    {
-      "atSha": "a6727dde6fa7bf50df1f22accec7b390b01fe94a",
-      "path": "source-notes/failure-noemit-early-agentic-adoption.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a6727dde6fa7bf50df1f22accec7b390b01fe94a/source-notes/failure-noemit-early-agentic-adoption.md",
-      "detectedAt": "2026-12-06T00:55:05+00:00"
-    },
-    {
-      "atSha": "a6727dde6fa7bf50df1f22accec7b390b01fe94a",
-      "path": "source-notes/failure-thailandjohn-schema-refactor-context-collapse.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a6727dde6fa7bf50df1f22accec7b390b01fe94a/source-notes/failure-thailandjohn-schema-refactor-context-collapse.md",
-      "detectedAt": "2026-12-06T00:55:05+00:00"
-    },
-    {
-      "atSha": "a6727dde6fa7bf50df1f22accec7b390b01fe94a",
-      "path": "scripts/check_chapter_source_cap.py",
-      "change": "modified",
-      "priority": 66,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a6727dde6fa7bf50df1f22accec7b390b01fe94a/scripts/check_chapter_source_cap.py",
-      "detectedAt": "2026-12-06T00:55:05+00:00"
-    },
-    {
-      "atSha": "340b69fd7c7c9e7228e67cfd66d807595f3ccd70",
-      "path": "source-notes/blog-anthropic-honeytokens-containing-agents.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/340b69fd7c7c9e7228e67cfd66d807595f3ccd70/source-notes/blog-anthropic-honeytokens-containing-agents.md",
-      "detectedAt": "2026-12-05T10:33:04+00:00"
-    },
-    {
-      "atSha": "340b69fd7c7c9e7228e67cfd66d807595f3ccd70",
-      "path": "source-notes/blog-sourcegraph-nicolae-mcp-server-user-experience.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/340b69fd7c7c9e7228e67cfd66d807595f3ccd70/source-notes/blog-sourcegraph-nicolae-mcp-server-user-experience.md",
-      "detectedAt": "2026-12-05T10:33:04+00:00"
-    },
-    {
-      "atSha": "340b69fd7c7c9e7228e67cfd66d807595f3ccd70",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/340b69fd7c7c9e7228e67cfd66d807595f3ccd70/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-05T10:33:04+00:00"
-    },
-    {
-      "atSha": "48758c220cd40f01aab2985d5a5e8269cac703a4",
-      "path": "source-notes/blog-google-agent-anomaly-detection-token-misuse.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/48758c220cd40f01aab2985d5a5e8269cac703a4/source-notes/blog-google-agent-anomaly-detection-token-misuse.md",
-      "detectedAt": "2026-12-04T10:13:22+00:00"
-    },
-    {
-      "atSha": "48758c220cd40f01aab2985d5a5e8269cac703a4",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/48758c220cd40f01aab2985d5a5e8269cac703a4/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-04T10:13:22+00:00"
-    },
-    {
-      "atSha": "f3edee7d317e8e2afdef3ac830e88a7bb05c62c7",
-      "path": "source-notes/blog-ghaw-agent-of-the-day-2026-12-02.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f3edee7d317e8e2afdef3ac830e88a7bb05c62c7/source-notes/blog-ghaw-agent-of-the-day-2026-12-02.md",
-      "detectedAt": "2026-12-03T19:55:52+00:00"
-    },
-    {
-      "atSha": "f3edee7d317e8e2afdef3ac830e88a7bb05c62c7",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f3edee7d317e8e2afdef3ac830e88a7bb05c62c7/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-03T19:55:52+00:00"
-    },
-    {
-      "atSha": "900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8",
-      "path": "source-notes/blog-openai-biobasicsbench-wet-lab.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8/source-notes/blog-openai-biobasicsbench-wet-lab.md",
-      "detectedAt": "2026-12-02T18:09:55+00:00"
-    },
-    {
-      "atSha": "900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8",
-      "path": "source-notes/blog-sourcegraph-dorfman-find-and-migrate-rsa.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8/source-notes/blog-sourcegraph-dorfman-find-and-migrate-rsa.md",
-      "detectedAt": "2026-12-02T18:09:55+00:00"
-    },
-    {
-      "atSha": "900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/900ad0dcad18ec9a71f3c56b86c39a1d177c5ba8/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-02T18:09:55+00:00"
-    },
-    {
-      "atSha": "414dd86616b76cece038450aefc79c858260c01e",
-      "path": "source-notes/blog-openai-cultfit-codex-case-study.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/414dd86616b76cece038450aefc79c858260c01e/source-notes/blog-openai-cultfit-codex-case-study.md",
-      "detectedAt": "2026-12-01T23:04:14+00:00"
-    },
-    {
-      "atSha": "414dd86616b76cece038450aefc79c858260c01e",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/414dd86616b76cece038450aefc79c858260c01e/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-01T23:04:14+00:00"
-    },
-    {
-      "atSha": "883005cebbbe0c5ac133c4534a43c043b82de414",
-      "path": "source-notes/blog-openai-gpt-6-cyber-aligned-security-agents.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/883005cebbbe0c5ac133c4534a43c043b82de414/source-notes/blog-openai-gpt-6-cyber-aligned-security-agents.md",
-      "detectedAt": "2026-11-30T13:23:12+00:00"
-    },
-    {
-      "atSha": "883005cebbbe0c5ac133c4534a43c043b82de414",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/883005cebbbe0c5ac133c4534a43c043b82de414/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-11-30T13:23:12+00:00"
-    },
-    {
-      "atSha": "91a62de9d91586cc33813ccdfe74a2e99aa4c598",
-      "path": "source-notes/blog-simonwillison-code-driven-ai-illustrations.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/91a62de9d91586cc33813ccdfe74a2e99aa4c598/source-notes/blog-simonwillison-code-driven-ai-illustrations.md",
-      "detectedAt": "2026-11-29T12:29:30+00:00"
-    },
-    {
-      "atSha": "91a62de9d91586cc33813ccdfe74a2e99aa4c598",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/91a62de9d91586cc33813ccdfe74a2e99aa4c598/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-11-29T12:29:30+00:00"
-    },
-    {
-      "atSha": "ac586d86e579aba3c6523eb9757558a20e12078e",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/ac586d86e579aba3c6523eb9757558a20e12078e/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-11-28T07:35:52+00:00"
-    },
-    {
-      "atSha": "98b6c28d727816c946e2f64b0f944a073ce52a4c",
-      "path": "source-notes/blog-jetbrains-kotlin-benchmark-2-closed-source.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/98b6c28d727816c946e2f64b0f944a073ce52a4c/source-notes/blog-jetbrains-kotlin-benchmark-2-closed-source.md",
-      "detectedAt": "2026-11-27T15:31:25+00:00"
-    },
-    {
-      "atSha": "98b6c28d727816c946e2f64b0f944a073ce52a4c",
-      "path": "source-notes/blog-openai-thousand-fewer-paths-to-root.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/98b6c28d727816c946e2f64b0f944a073ce52a4c/source-notes/blog-openai-thousand-fewer-paths-to-root.md",
-      "detectedAt": "2026-11-27T15:31:25+00:00"
-    },
-    {
-      "atSha": "98b6c28d727816c946e2f64b0f944a073ce52a4c",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/98b6c28d727816c946e2f64b0f944a073ce52a4c/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-11-27T15:31:25+00:00"
-    },
-    {
-      "atSha": "5e15c0fdb0ccced43f9b80b6c210f5e8f3194c7a",
-      "path": "source-notes/blog-anthropic-skills-over-mcp-tasks-elicitation.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/5e15c0fdb0ccced43f9b80b6c210f5e8f3194c7a/source-notes/blog-anthropic-skills-over-mcp-tasks-elicitation.md",
-      "detectedAt": "2026-11-26T14:20:47+00:00"
-    },
-    {
-      "atSha": "5e15c0fdb0ccced43f9b80b6c210f5e8f3194c7a",
-      "path": "source-notes/blog-ghaw-agent-of-the-day-2026-11-25.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/5e15c0fdb0ccced43f9b80b6c210f5e8f3194c7a/source-notes/blog-ghaw-agent-of-the-day-2026-11-25.md",
-      "detectedAt": "2026-11-26T14:20:47+00:00"
-    },
-    {
-      "atSha": "5e15c0fdb0ccced43f9b80b6c210f5e8f3194c7a",
-      "path": "source-notes/blog-simonwillison-three-llm-inflection-points.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/5e15c0fdb0ccced43f9b80b6c210f5e8f3194c7a/source-notes/blog-simonwillison-three-llm-inflection-points.md",
-      "detectedAt": "2026-11-26T14:20:47+00:00"
     }
   ],
-  "relevantCount": 19,
+  "relevantCount": 35,
   "reviewNeeded": true,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

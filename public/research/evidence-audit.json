@@ -1,17 +1,17 @@
 {
   "schema": "torsionfield-evidence-audit/1",
   "auditMethodRevision": "2026-10-10.r2",
-  "upstreamSha": "07a6bce6c351fd6ee6c12d55f96c9529f24a478e",
+  "upstreamSha": "34ab2533749d1c3b0a32f883675a3c42c5dac7ae",
   "sourceNote": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-  "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+  "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/34ab2533749d1c3b0a32f883675a3c42c5dac7ae/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
   "originalPublisher": "UK AI Security Institute",
   "primaryUrl": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
   "commentaryUrl": "https://simonwillison.net/2026/Apr/30/gpt-55-cyber-capabilities/",
-  "checkedAt": "2026-12-06T08:45:49+00:00",
+  "checkedAt": "2026-12-07T21:45:36+00:00",
   "sourceHashes": {
     "noteSha256": "16d29dda629d9ee79632d55e75a92d0781ab986916f21ed01490a665ac5a0657",
     "primarySha256": "938b0ca5a95c43f2d356ea3b90babcc9d60883aed7df44bb03e4167785743e73",
-    "commentarySha256": "fe5b493094a35c7db864ec841a97943ba833a63059eb6c346e37db8d17f5e1f5"
+    "commentarySha256": "e268a2f711000b35cdc4a10567edb747eb1785448d0a5a290cd3fd9676b25ee0"
   },
   "claims": [
     {
@@ -19,56 +19,56 @@
       "heading": "GPT-5.5 is comparable to Claude Mythos Preview on AISI cyber benchmarks and is generally available today, unlike Mythos",
       "quoteStatus": "quote-not-located",
       "reviewStatus": "pending-independent-judgment",
-      "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-simonwillison-aisi-gpt55-cyber.md"
+      "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/34ab2533749d1c3b0a32f883675a3c42c5dac7ae/source-notes/blog-simonwillison-aisi-gpt55-cyber.md"
     },
     {
       "claimId": 2,
       "heading": "GPT-5.5 achieves 71.4% (±8.0%) on Expert-level cyber tasks — the highest score AISI has recorded on this benchmark tier",
       "quoteStatus": "quote-not-located",
       "reviewStatus": "pending-independent-judgment",
-      "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-simonwillison-aisi-gpt55-cyber.md"
+      "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/34ab2533749d1c3b0a32f883675a3c42c5dac7ae/source-notes/blog-simonwillison-aisi-gpt55-cyber.md"
     },
     {
       "claimId": 3,
       "heading": "GPT-5.5 is the second model ever to complete AISI's \"The Last Ones\" corporate network attack simulation, doing so in 2 of 10 attempts",
       "quoteStatus": "primary-text-located",
       "reviewStatus": "pending-independent-judgment",
-      "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-simonwillison-aisi-gpt55-cyber.md"
+      "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/34ab2533749d1c3b0a32f883675a3c42c5dac7ae/source-notes/blog-simonwillison-aisi-gpt55-cyber.md"
     },
     {
       "claimId": 4,
       "heading": "TLO performance continues to scale with the amount of inference compute spent",
       "quoteStatus": "primary-text-located",
       "reviewStatus": "pending-independent-judgment",
-      "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-simonwillison-aisi-gpt55-cyber.md"
+      "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/34ab2533749d1c3b0a32f883675a3c42c5dac7ae/source-notes/blog-simonwillison-aisi-gpt55-cyber.md"
     },
     {
       "claimId": 5,
       "heading": "GPT-5.5 solved the rust_vm reverse-engineering CTF challenge in 10 minutes 22 seconds at $1.73 cost; a human expert required approximately 12 hours",
       "quoteStatus": "primary-text-located",
       "reviewStatus": "pending-independent-judgment",
-      "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-simonwillison-aisi-gpt55-cyber.md"
+      "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/34ab2533749d1c3b0a32f883675a3c42c5dac7ae/source-notes/blog-simonwillison-aisi-gpt55-cyber.md"
     },
     {
       "claimId": 6,
       "heading": "AISI expert red-teamers found a universal jailbreak effective across all malicious cyber queries in approximately 6 hours; OpenAI made safeguard updates but verification was blocked by a configuration issue",
       "quoteStatus": "primary-text-located",
       "reviewStatus": "pending-independent-judgment",
-      "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-simonwillison-aisi-gpt55-cyber.md"
+      "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/34ab2533749d1c3b0a32f883675a3c42c5dac7ae/source-notes/blog-simonwillison-aisi-gpt55-cyber.md"
     },
     {
       "claimId": 7,
       "heading": "GPT-5.5 cannot solve the \"Cooling Tower\" industrial control system simulation — no model has yet succeeded on this range",
       "quoteStatus": "not-tested",
       "reviewStatus": "pending-independent-judgment",
-      "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-simonwillison-aisi-gpt55-cyber.md"
+      "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/34ab2533749d1c3b0a32f883675a3c42c5dac7ae/source-notes/blog-simonwillison-aisi-gpt55-cyber.md"
     },
     {
       "claimId": 8,
       "heading": "Rapid improvement on cyber tasks may be part of a more general trend in frontier model capability",
       "quoteStatus": "primary-text-located",
       "reviewStatus": "pending-independent-judgment",
-      "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/07a6bce6c351fd6ee6c12d55f96c9529f24a478e/source-notes/blog-simonwillison-aisi-gpt55-cyber.md"
+      "sourceUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/34ab2533749d1c3b0a32f883675a3c42c5dac7ae/source-notes/blog-simonwillison-aisi-gpt55-cyber.md"
     }
   ],
   "literalAnchors": [
@@ -124,17 +124,17 @@
   "publicationState": "review-required",
   "method": "Literal text checks are mechanical provenance signals, not semantic verification. Independent editorial review required.",
   "otherChangedNotes": [
-    "source-notes/blog-anthropic-claude-duet-safety-privacy-security.md",
-    "source-notes/blog-ghaw-agent-of-the-day-2026-10-23.md",
-    "source-notes/blog-latentspace-anthropic-dynamic-workflows-aie-nyc.md",
-    "source-notes/blog-latentspace-lovable-agent-usable-apps.md",
-    "source-notes/blog-openai-asana-browser-agent-cost.md",
-    "source-notes/blog-openai-block-ai-powered-security.md",
-    "source-notes/blog-openai-safety-cases-frontier-training.md",
-    "source-notes/blog-simonwillison-battle-drones-rts.md",
-    "source-notes/blog-simonwillison-navier-stokes-data-use.md",
-    "source-notes/blog-vercel-ai-sdk-harness-subscription-auth.md",
-    "source-notes/discussion-latentspace-thariq-claude-code-next-era.md",
-    "source-notes/docs-github-copilot-jetbrains-managed-default-model-mcp-startup-oct2026.md"
+    "source-notes/blog-anthropic-alignment-assessment-cybersecurity-incidents.md",
+    "source-notes/blog-anthropic-carlini-building-c-compiler-parallel-claudes.md",
+    "source-notes/blog-cursor-long-running-agents-research-preview.md",
+    "source-notes/blog-decoder-microsoft-pulls-claude-code-licenses.md",
+    "source-notes/blog-maggieappleton-gastown-agent-patterns.md",
+    "source-notes/docs-claude-changelog-claude-code-reads-agents-md.md",
+    "source-notes/docs-claude-code-changelog.md",
+    "source-notes/docs-cursor-changelog-cloud-agents-goal-subscriptions.md",
+    "source-notes/failure-csa-instruction-file-poisoning.md",
+    "source-notes/failure-cursor-allowlist-env-var-bypass-cve-2026-22708.md",
+    "source-notes/failure-microsoft-mastra-npm-supply-chain-compromise-sapphire-sleet.md",
+    "source-notes/failure-redhat-rhsb-2026-006-redhat-cloud-services-npm-compromise.md"
   ]
 }

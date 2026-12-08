@@ -36,8 +36,26 @@
       "status": "live"
     }
   ],
-  "updatedAt": "2026-12-07T17:09:32.111666+00:00",
+  "updatedAt": "2026-12-08T16:49:41.758737+00:00",
   "items": [
+    {
+      "source": "PortSwigger Research",
+      "title": "Racing past HTTPS-First",
+      "url": "https://portswigger.net/research/racing-past-https-first",
+      "date": "2026-12-08T14:28:00+00:00"
+    },
+    {
+      "source": "Trail of Bits",
+      "title": "A patching playbook built from 500+ merged fixes",
+      "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+      "date": "2026-12-08T12:00:00+00:00"
+    },
+    {
+      "source": "Unit 42",
+      "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+      "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+      "date": "2026-12-07T23:00:42+00:00"
+    },
     {
       "source": "Unit 42",
       "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
@@ -85,12 +103,6 @@
       "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
       "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
       "date": "2026-12-01T23:00:43+00:00"
-    },
-    {
-      "source": "Unit 42",
-      "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
-      "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
-      "date": "2026-12-01T21:45:59+00:00"
     },
     {
       "source": "Trail of Bits",
@@ -165,12 +177,6 @@
       "date": "2026-11-05T21:19:58+00:00"
     },
     {
-      "source": "PortSwigger Research",
-      "title": "Making HTTP header injection critical with one prompt",
-      "url": "https://portswigger.net/research/making-http-header-injection-critical-with-one-prompt",
-      "date": "2026-11-04T15:12:29+00:00"
-    },
-    {
       "source": "SentinelLABS",
       "title": "VerifiedIDA | Making LLM-Driven Reverse Engineering Inspectable, Continuable and Reusable",
       "url": "https://www.sentinelone.com/labs/verifiedida-making-llm-driven-reverse-engineering-inspectable-continuable-and-reusable/",
@@ -187,12 +193,6 @@
       "title": "Backporting security fixes at scale with Codex",
       "url": "https://blog.trailofbits.com/2026/11/02/backporting-security-fixes-at-scale-with-codex/",
       "date": "2026-11-02T12:00:00+00:00"
-    },
-    {
-      "source": "Trail of Bits",
-      "title": "Your AI agent fixed the bug, but what else did it change?",
-      "url": "https://blog.trailofbits.com/2026/10/21/your-ai-agent-fixed-the-bug-but-what-else-did-it-change/",
-      "date": "2026-10-21T15:00:00+00:00"
     },
     {
       "source": "watchTowr Labs",

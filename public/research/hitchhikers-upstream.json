@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "8821df46dcedc069e7a5ca11f41fb3e31d399b46",
-  "previousSha": "34ab2533749d1c3b0a32f883675a3c42c5dac7ae",
-  "checkedAt": "2026-12-08T07:36:31+00:00",
-  "sourceCommitAt": "2026-12-08T07:26:12Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/34ab2533749d1c3b0a32f883675a3c42c5dac7ae...8821df46dcedc069e7a5ca11f41fb3e31d399b46",
+  "upstreamSha": "b754b40074e6109e40b21f89fc9558f6d448065f",
+  "previousSha": "8821df46dcedc069e7a5ca11f41fb3e31d399b46",
+  "checkedAt": "2026-12-08T19:45:18+00:00",
+  "sourceCommitAt": "2026-12-08T12:54:26Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/8821df46dcedc069e7a5ca11f41fb3e31d399b46...b754b40074e6109e40b21f89fc9558f6d448065f",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/8821df46dcedc069e7a5ca11f41fb3e31d399b46/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b754b40074e6109e40b21f89fc9558f6d448065f/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -28,48 +28,7 @@
       "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities"
     }
   ],
-  "changed": [
-    {
-      "atSha": "8821df46dcedc069e7a5ca11f41fb3e31d399b46",
-      "path": "source-notes/blog-anthropic-fde-ideas-to-ai-agents.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/8821df46dcedc069e7a5ca11f41fb3e31d399b46/source-notes/blog-anthropic-fde-ideas-to-ai-agents.md",
-      "detectedAt": "2026-12-08T07:36:31+00:00"
-    },
-    {
-      "atSha": "8821df46dcedc069e7a5ca11f41fb3e31d399b46",
-      "path": "source-notes/blog-google-developers-longitudinal-simulation-health-agents.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/8821df46dcedc069e7a5ca11f41fb3e31d399b46/source-notes/blog-google-developers-longitudinal-simulation-health-agents.md",
-      "detectedAt": "2026-12-08T07:36:31+00:00"
-    },
-    {
-      "atSha": "8821df46dcedc069e7a5ca11f41fb3e31d399b46",
-      "path": "source-notes/blog-openai-singapore-airlines-travel-work.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/8821df46dcedc069e7a5ca11f41fb3e31d399b46/source-notes/blog-openai-singapore-airlines-travel-work.md",
-      "detectedAt": "2026-12-08T07:36:31+00:00"
-    },
-    {
-      "atSha": "8821df46dcedc069e7a5ca11f41fb3e31d399b46",
-      "path": "source-notes/failure-jesta-vibeoffense-opencode-financial-probe.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/8821df46dcedc069e7a5ca11f41fb3e31d399b46/source-notes/failure-jesta-vibeoffense-opencode-financial-probe.md",
-      "detectedAt": "2026-12-08T07:36:31+00:00"
-    },
-    {
-      "atSha": "8821df46dcedc069e7a5ca11f41fb3e31d399b46",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/8821df46dcedc069e7a5ca11f41fb3e31d399b46/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-08T07:36:31+00:00"
-    }
-  ],
+  "changed": [],
   "events": [
     {
       "atSha": "8821df46dcedc069e7a5ca11f41fb3e31d399b46",
@@ -712,7 +671,7 @@
       "detectedAt": "2026-12-06T17:48:26+00:00"
     }
   ],
-  "relevantCount": 5,
+  "relevantCount": 0,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

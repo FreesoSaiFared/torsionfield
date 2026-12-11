@@ -36,13 +36,31 @@
       "status": "live"
     }
   ],
-  "updatedAt": "2026-12-10T20:57:51.089852+00:00",
+  "updatedAt": "2026-12-11T22:03:16.622092+00:00",
   "items": [
     {
       "source": "Unit 42",
-      "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
       "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-      "date": "2026-12-10T18:07:29+00:00"
+      "date": "2026-12-11T18:38:29+00:00"
+    },
+    {
+      "source": "Cloudflare",
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "date": "2026-12-11T15:59:41+00:00"
+    },
+    {
+      "source": "Cloudflare",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "date": "2026-12-11T14:00:00+00:00"
+    },
+    {
+      "source": "PortSwigger Research",
+      "title": "DOM Invader v3",
+      "url": "https://portswigger.net/research/dom-invader-v3",
+      "date": "2026-12-11T11:02:56+00:00"
     },
     {
       "source": "Cloudflare",
@@ -69,22 +87,10 @@
       "date": "2026-12-10T10:00:00+00:00"
     },
     {
-      "source": "Cloudflare",
-      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-      "date": "2026-12-09T20:27:24+00:00"
-    },
-    {
       "source": "Unit 42",
       "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
       "url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
       "date": "2026-12-09T17:40:58+00:00"
-    },
-    {
-      "source": "Cloudflare",
-      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
-      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
-      "date": "2026-12-09T14:00:00+00:00"
     },
     {
       "source": "PortSwigger Research",
@@ -163,12 +169,6 @@
       "title": "LABScon26 Replay | Let’s Get Physical: Why Cybersecurity Needs Hardware-Based Security to Survive AI",
       "url": "https://www.sentinelone.com/labs/labscon26-replay-let-s-get-physical-why-cybersecurity-needs-hardware-based-security-to-survive-ai/",
       "date": "2026-11-12T14:00:02+00:00"
-    },
-    {
-      "source": "PortSwigger Research",
-      "title": "Blind trust: stealing credentials through CSP",
-      "url": "https://portswigger.net/research/blind-trust-stealing-credentials-through-csp",
-      "date": "2026-11-11T14:26:01+00:00"
     },
     {
       "source": "Trail of Bits",

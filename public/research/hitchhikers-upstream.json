@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "88ba2ae0cf6584bdef90372776ca0bbb7b9899bb",
-  "previousSha": "fc82899d83b5e9541172d2a9bb80db679906dae5",
-  "checkedAt": "2026-12-10T08:13:42+00:00",
-  "sourceCommitAt": "2026-12-10T07:31:18Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/fc82899d83b5e9541172d2a9bb80db679906dae5...88ba2ae0cf6584bdef90372776ca0bbb7b9899bb",
+  "upstreamSha": "93b118682599a44cefc0d7f5ee016812affc1fce",
+  "previousSha": "88ba2ae0cf6584bdef90372776ca0bbb7b9899bb",
+  "checkedAt": "2026-12-11T01:57:37+00:00",
+  "sourceCommitAt": "2026-12-10T10:29:10Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/88ba2ae0cf6584bdef90372776ca0bbb7b9899bb...93b118682599a44cefc0d7f5ee016812affc1fce",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/88ba2ae0cf6584bdef90372776ca0bbb7b9899bb/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/93b118682599a44cefc0d7f5ee016812affc1fce/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -30,39 +30,55 @@
   ],
   "changed": [
     {
-      "atSha": "88ba2ae0cf6584bdef90372776ca0bbb7b9899bb",
-      "path": "source-notes/blog-claude-dev-hegazy-prs-doubled-every-45-days.md",
+      "atSha": "93b118682599a44cefc0d7f5ee016812affc1fce",
+      "path": "source-notes/blog-latentspace-canva-models-evals-mcp.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/88ba2ae0cf6584bdef90372776ca0bbb7b9899bb/source-notes/blog-claude-dev-hegazy-prs-doubled-every-45-days.md",
-      "detectedAt": "2026-12-10T08:13:42+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/93b118682599a44cefc0d7f5ee016812affc1fce/source-notes/blog-latentspace-canva-models-evals-mcp.md",
+      "detectedAt": "2026-12-11T01:57:37+00:00"
     },
     {
-      "atSha": "88ba2ae0cf6584bdef90372776ca0bbb7b9899bb",
-      "path": "source-notes/blog-claude-dev-lance-martin-unhobbling-agent-harnesses.md",
+      "atSha": "93b118682599a44cefc0d7f5ee016812affc1fce",
+      "path": "source-notes/blog-simonwillison-cohere-transcribe-2-live.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/88ba2ae0cf6584bdef90372776ca0bbb7b9899bb/source-notes/blog-claude-dev-lance-martin-unhobbling-agent-harnesses.md",
-      "detectedAt": "2026-12-10T08:13:42+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/93b118682599a44cefc0d7f5ee016812affc1fce/source-notes/blog-simonwillison-cohere-transcribe-2-live.md",
+      "detectedAt": "2026-12-11T01:57:37+00:00"
     },
     {
-      "atSha": "88ba2ae0cf6584bdef90372776ca0bbb7b9899bb",
-      "path": "source-notes/blog-openai-gilbert-tobin-ceo-qa-nickless.md",
+      "atSha": "93b118682599a44cefc0d7f5ee016812affc1fce",
+      "path": "source-notes/blog-sourcegraph-dorfman-nemesiis-aspnet-find-affected-apps.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/88ba2ae0cf6584bdef90372776ca0bbb7b9899bb/source-notes/blog-openai-gilbert-tobin-ceo-qa-nickless.md",
-      "detectedAt": "2026-12-10T08:13:42+00:00"
-    },
-    {
-      "atSha": "88ba2ae0cf6584bdef90372776ca0bbb7b9899bb",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/88ba2ae0cf6584bdef90372776ca0bbb7b9899bb/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-10T08:13:42+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/93b118682599a44cefc0d7f5ee016812affc1fce/source-notes/blog-sourcegraph-dorfman-nemesiis-aspnet-find-affected-apps.md",
+      "detectedAt": "2026-12-11T01:57:37+00:00"
     }
   ],
   "events": [
+    {
+      "atSha": "93b118682599a44cefc0d7f5ee016812affc1fce",
+      "path": "source-notes/blog-latentspace-canva-models-evals-mcp.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/93b118682599a44cefc0d7f5ee016812affc1fce/source-notes/blog-latentspace-canva-models-evals-mcp.md",
+      "detectedAt": "2026-12-11T01:57:37+00:00"
+    },
+    {
+      "atSha": "93b118682599a44cefc0d7f5ee016812affc1fce",
+      "path": "source-notes/blog-simonwillison-cohere-transcribe-2-live.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/93b118682599a44cefc0d7f5ee016812affc1fce/source-notes/blog-simonwillison-cohere-transcribe-2-live.md",
+      "detectedAt": "2026-12-11T01:57:37+00:00"
+    },
+    {
+      "atSha": "93b118682599a44cefc0d7f5ee016812affc1fce",
+      "path": "source-notes/blog-sourcegraph-dorfman-nemesiis-aspnet-find-affected-apps.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/93b118682599a44cefc0d7f5ee016812affc1fce/source-notes/blog-sourcegraph-dorfman-nemesiis-aspnet-find-affected-apps.md",
+      "detectedAt": "2026-12-11T01:57:37+00:00"
+    },
     {
       "atSha": "88ba2ae0cf6584bdef90372776ca0bbb7b9899bb",
       "path": "source-notes/blog-claude-dev-hegazy-prs-doubled-every-45-days.md",
@@ -678,33 +694,9 @@
       "priority": 70,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-harness-long-running.md",
       "detectedAt": "2026-12-06T17:48:26+00:00"
-    },
-    {
-      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
-      "path": "source-notes/blog-anthropic-harnessing-claude-intelligence.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-harnessing-claude-intelligence.md",
-      "detectedAt": "2026-12-06T17:48:26+00:00"
-    },
-    {
-      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
-      "path": "source-notes/blog-anthropic-multi-agent-coordination-patterns.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-multi-agent-coordination-patterns.md",
-      "detectedAt": "2026-12-06T17:48:26+00:00"
-    },
-    {
-      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
-      "path": "source-notes/blog-anthropic-seeing-like-an-agent.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-seeing-like-an-agent.md",
-      "detectedAt": "2026-12-06T17:48:26+00:00"
     }
   ],
-  "relevantCount": 4,
+  "relevantCount": 3,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

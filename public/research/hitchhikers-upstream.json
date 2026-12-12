@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "f133414dcd33a45c038c766518a9da8b882c74fd",
-  "previousSha": "93b118682599a44cefc0d7f5ee016812affc1fce",
-  "checkedAt": "2026-12-11T17:59:47+00:00",
-  "sourceCommitAt": "2026-12-11T07:28:18Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/93b118682599a44cefc0d7f5ee016812affc1fce...f133414dcd33a45c038c766518a9da8b882c74fd",
+  "upstreamSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
+  "previousSha": "f133414dcd33a45c038c766518a9da8b882c74fd",
+  "checkedAt": "2026-12-12T09:25:38+00:00",
+  "sourceCommitAt": "2026-12-12T08:30:25Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/f133414dcd33a45c038c766518a9da8b882c74fd...f1457002374f9c91ec155c58363af5b0dbd7fa9a",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f133414dcd33a45c038c766518a9da8b882c74fd/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -30,23 +30,71 @@
   ],
   "changed": [
     {
-      "atSha": "f133414dcd33a45c038c766518a9da8b882c74fd",
-      "path": "source-notes/blog-anthropic-political-economy-multi-agent-governance.md",
+      "atSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
+      "path": "source-notes/blog-google-run-ai-agents-on-kubernetes-with-ax.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f133414dcd33a45c038c766518a9da8b882c74fd/source-notes/blog-anthropic-political-economy-multi-agent-governance.md",
-      "detectedAt": "2026-12-11T17:59:47+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/source-notes/blog-google-run-ai-agents-on-kubernetes-with-ax.md",
+      "detectedAt": "2026-12-12T09:25:38+00:00"
     },
     {
-      "atSha": "f133414dcd33a45c038c766518a9da8b882c74fd",
+      "atSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
+      "path": "source-notes/blog-thoughtworks-soni-mcp-code-mode-over-sdk.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/source-notes/blog-thoughtworks-soni-mcp-code-mode-over-sdk.md",
+      "detectedAt": "2026-12-12T09:25:38+00:00"
+    },
+    {
+      "atSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
+      "path": "source-notes/docs-cognition-agent-memory-repo.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/source-notes/docs-cognition-agent-memory-repo.md",
+      "detectedAt": "2026-12-12T09:25:38+00:00"
+    },
+    {
+      "atSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
       "path": "registry/trusted-feeds-state.json",
       "change": "modified",
       "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f133414dcd33a45c038c766518a9da8b882c74fd/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-11T17:59:47+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-12T09:25:38+00:00"
     }
   ],
   "events": [
+    {
+      "atSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
+      "path": "source-notes/blog-google-run-ai-agents-on-kubernetes-with-ax.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/source-notes/blog-google-run-ai-agents-on-kubernetes-with-ax.md",
+      "detectedAt": "2026-12-12T09:25:38+00:00"
+    },
+    {
+      "atSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
+      "path": "source-notes/blog-thoughtworks-soni-mcp-code-mode-over-sdk.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/source-notes/blog-thoughtworks-soni-mcp-code-mode-over-sdk.md",
+      "detectedAt": "2026-12-12T09:25:38+00:00"
+    },
+    {
+      "atSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
+      "path": "source-notes/docs-cognition-agent-memory-repo.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/source-notes/docs-cognition-agent-memory-repo.md",
+      "detectedAt": "2026-12-12T09:25:38+00:00"
+    },
+    {
+      "atSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-12T09:25:38+00:00"
+    },
     {
       "atSha": "f133414dcd33a45c038c766518a9da8b882c74fd",
       "path": "source-notes/blog-anthropic-political-economy-multi-agent-governance.md",
@@ -654,41 +702,9 @@
       "priority": 73,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/.github/workflows/scribe.yml",
       "detectedAt": "2026-12-06T17:48:26+00:00"
-    },
-    {
-      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
-      "path": ".github/workflows/smith-on-source-merge.yml",
-      "change": "modified",
-      "priority": 73,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/.github/workflows/smith-on-source-merge.yml",
-      "detectedAt": "2026-12-06T17:48:26+00:00"
-    },
-    {
-      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
-      "path": ".github/workflows/smith-rework.yml",
-      "change": "modified",
-      "priority": 73,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/.github/workflows/smith-rework.yml",
-      "detectedAt": "2026-12-06T17:48:26+00:00"
-    },
-    {
-      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
-      "path": "source-notes/blog-anthropic-carta-healthcare-context-engineering.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-carta-healthcare-context-engineering.md",
-      "detectedAt": "2026-12-06T17:48:26+00:00"
-    },
-    {
-      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
-      "path": "source-notes/blog-anthropic-claude-code-auto-mode.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/source-notes/blog-anthropic-claude-code-auto-mode.md",
-      "detectedAt": "2026-12-06T17:48:26+00:00"
     }
   ],
-  "relevantCount": 2,
+  "relevantCount": 4,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

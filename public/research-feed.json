@@ -36,8 +36,14 @@
       "status": "live"
     }
   ],
-  "updatedAt": "2026-12-11T22:03:16.622092+00:00",
+  "updatedAt": "2026-12-12T20:50:05.570982+00:00",
   "items": [
+    {
+      "source": "PortSwigger Research",
+      "title": "Pwned as intended: weaponizing documentation at scale",
+      "url": "https://portswigger.net/research/pwned-as-intended",
+      "date": "2026-12-12T17:00:00+00:00"
+    },
     {
       "source": "Unit 42",
       "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
@@ -151,12 +157,6 @@
       "title": "Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering",
       "url": "https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/",
       "date": "2026-11-30T14:00:00+00:00"
-    },
-    {
-      "source": "PortSwigger Research",
-      "title": "Achieving the impossible: XSS in innerHTML without equals",
-      "url": "https://portswigger.net/research/achieving-the-impossible-xss-in-innerhtml-without-equals",
-      "date": "2026-11-18T14:39:45+00:00"
     },
     {
       "source": "SentinelLABS",

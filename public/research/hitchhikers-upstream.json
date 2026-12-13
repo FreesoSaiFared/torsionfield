@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
-  "previousSha": "f133414dcd33a45c038c766518a9da8b882c74fd",
-  "checkedAt": "2026-12-12T09:25:38+00:00",
-  "sourceCommitAt": "2026-12-12T08:30:25Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/f133414dcd33a45c038c766518a9da8b882c74fd...f1457002374f9c91ec155c58363af5b0dbd7fa9a",
+  "upstreamSha": "d7a9cd0b72b456bef38b705c4f4c6f9cb8a3ec5e",
+  "previousSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
+  "checkedAt": "2026-12-13T01:30:49+00:00",
+  "sourceCommitAt": "2026-12-12T15:26:55Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/f1457002374f9c91ec155c58363af5b0dbd7fa9a...d7a9cd0b72b456bef38b705c4f4c6f9cb8a3ec5e",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/d7a9cd0b72b456bef38b705c4f4c6f9cb8a3ec5e/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -30,39 +30,23 @@
   ],
   "changed": [
     {
-      "atSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
-      "path": "source-notes/blog-google-run-ai-agents-on-kubernetes-with-ax.md",
+      "atSha": "d7a9cd0b72b456bef38b705c4f4c6f9cb8a3ec5e",
+      "path": "source-notes/blog-openai-holiday-extras-codex-case-study.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/source-notes/blog-google-run-ai-agents-on-kubernetes-with-ax.md",
-      "detectedAt": "2026-12-12T09:25:38+00:00"
-    },
-    {
-      "atSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
-      "path": "source-notes/blog-thoughtworks-soni-mcp-code-mode-over-sdk.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/source-notes/blog-thoughtworks-soni-mcp-code-mode-over-sdk.md",
-      "detectedAt": "2026-12-12T09:25:38+00:00"
-    },
-    {
-      "atSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
-      "path": "source-notes/docs-cognition-agent-memory-repo.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/source-notes/docs-cognition-agent-memory-repo.md",
-      "detectedAt": "2026-12-12T09:25:38+00:00"
-    },
-    {
-      "atSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-12T09:25:38+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/d7a9cd0b72b456bef38b705c4f4c6f9cb8a3ec5e/source-notes/blog-openai-holiday-extras-codex-case-study.md",
+      "detectedAt": "2026-12-13T01:30:49+00:00"
     }
   ],
   "events": [
+    {
+      "atSha": "d7a9cd0b72b456bef38b705c4f4c6f9cb8a3ec5e",
+      "path": "source-notes/blog-openai-holiday-extras-codex-case-study.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/d7a9cd0b72b456bef38b705c4f4c6f9cb8a3ec5e/source-notes/blog-openai-holiday-extras-codex-case-study.md",
+      "detectedAt": "2026-12-13T01:30:49+00:00"
+    },
     {
       "atSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
       "path": "source-notes/blog-google-run-ai-agents-on-kubernetes-with-ax.md",
@@ -694,17 +678,9 @@
       "priority": 73,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/.github/workflows/gardener.yml",
       "detectedAt": "2026-12-06T17:48:26+00:00"
-    },
-    {
-      "atSha": "b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce",
-      "path": ".github/workflows/scribe.yml",
-      "change": "modified",
-      "priority": 73,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/b4cb7eaeb3770bd6f53f139ebcad346a3c2895ce/.github/workflows/scribe.yml",
-      "detectedAt": "2026-12-06T17:48:26+00:00"
     }
   ],
-  "relevantCount": 4,
+  "relevantCount": 1,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

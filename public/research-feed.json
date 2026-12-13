@@ -36,7 +36,7 @@
       "status": "live"
     }
   ],
-  "updatedAt": "2026-12-12T20:50:05.570982+00:00",
+  "updatedAt": "2026-12-13T19:59:53.002651+00:00",
   "items": [
     {
       "source": "PortSwigger Research",
@@ -46,7 +46,7 @@
     },
     {
       "source": "Unit 42",
-      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
       "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
       "date": "2026-12-11T18:38:29+00:00"
     },

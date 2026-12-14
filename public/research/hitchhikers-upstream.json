@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "a069a9e4417d691194b4f0a3ec03b7238932c16d",
-  "previousSha": "d7a9cd0b72b456bef38b705c4f4c6f9cb8a3ec5e",
-  "checkedAt": "2026-12-13T14:58:59+00:00",
-  "sourceCommitAt": "2026-12-13T09:12:08Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/d7a9cd0b72b456bef38b705c4f4c6f9cb8a3ec5e...a069a9e4417d691194b4f0a3ec03b7238932c16d",
+  "upstreamSha": "2843f377a46872b94f3486394866e06b3ffecd08",
+  "previousSha": "a069a9e4417d691194b4f0a3ec03b7238932c16d",
+  "checkedAt": "2026-12-14T05:36:33+00:00",
+  "sourceCommitAt": "2026-12-13T16:11:29Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/a069a9e4417d691194b4f0a3ec03b7238932c16d...2843f377a46872b94f3486394866e06b3ffecd08",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a069a9e4417d691194b4f0a3ec03b7238932c16d/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/2843f377a46872b94f3486394866e06b3ffecd08/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -28,96 +28,7 @@
       "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities"
     }
   ],
-  "changed": [
-    {
-      "atSha": "a069a9e4417d691194b4f0a3ec03b7238932c16d",
-      "path": "source-notes/blog-openai-shield-legacy-portal-computer-use.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a069a9e4417d691194b4f0a3ec03b7238932c16d/source-notes/blog-openai-shield-legacy-portal-computer-use.md",
-      "detectedAt": "2026-12-13T14:58:59+00:00"
-    },
-    {
-      "atSha": "a069a9e4417d691194b4f0a3ec03b7238932c16d",
-      "path": "source-notes/blog-simonwillison-cybersecurity-proof-of-work.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a069a9e4417d691194b4f0a3ec03b7238932c16d/source-notes/blog-simonwillison-cybersecurity-proof-of-work.md",
-      "detectedAt": "2026-12-13T14:58:59+00:00"
-    },
-    {
-      "atSha": "a069a9e4417d691194b4f0a3ec03b7238932c16d",
-      "path": "source-notes/blog-simonwillison-mlx-audio.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a069a9e4417d691194b4f0a3ec03b7238932c16d/source-notes/blog-simonwillison-mlx-audio.md",
-      "detectedAt": "2026-12-13T14:58:59+00:00"
-    },
-    {
-      "atSha": "a069a9e4417d691194b4f0a3ec03b7238932c16d",
-      "path": "source-notes/blog-simonwillison-muse-spark.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a069a9e4417d691194b4f0a3ec03b7238932c16d/source-notes/blog-simonwillison-muse-spark.md",
-      "detectedAt": "2026-12-13T14:58:59+00:00"
-    },
-    {
-      "atSha": "a069a9e4417d691194b4f0a3ec03b7238932c16d",
-      "path": "source-notes/blog-simonwillison-servo-crate-exploration.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a069a9e4417d691194b4f0a3ec03b7238932c16d/source-notes/blog-simonwillison-servo-crate-exploration.md",
-      "detectedAt": "2026-12-13T14:58:59+00:00"
-    },
-    {
-      "atSha": "a069a9e4417d691194b4f0a3ec03b7238932c16d",
-      "path": "source-notes/blog-simonwillison-steve-yegge.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a069a9e4417d691194b4f0a3ec03b7238932c16d/source-notes/blog-simonwillison-steve-yegge.md",
-      "detectedAt": "2026-12-13T14:58:59+00:00"
-    },
-    {
-      "atSha": "a069a9e4417d691194b4f0a3ec03b7238932c16d",
-      "path": "source-notes/blog-simonwillison-voice-mode-weaker.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a069a9e4417d691194b4f0a3ec03b7238932c16d/source-notes/blog-simonwillison-voice-mode-weaker.md",
-      "detectedAt": "2026-12-13T14:58:59+00:00"
-    },
-    {
-      "atSha": "a069a9e4417d691194b4f0a3ec03b7238932c16d",
-      "path": "source-notes/blog-thebatch-nemotron-agent-infra.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a069a9e4417d691194b4f0a3ec03b7238932c16d/source-notes/blog-thebatch-nemotron-agent-infra.md",
-      "detectedAt": "2026-12-13T14:58:59+00:00"
-    },
-    {
-      "atSha": "a069a9e4417d691194b4f0a3ec03b7238932c16d",
-      "path": "source-notes/docs-github-copilot-agent-model-selection.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a069a9e4417d691194b4f0a3ec03b7238932c16d/source-notes/docs-github-copilot-agent-model-selection.md",
-      "detectedAt": "2026-12-13T14:58:59+00:00"
-    },
-    {
-      "atSha": "a069a9e4417d691194b4f0a3ec03b7238932c16d",
-      "path": "source-notes/docs-github-copilot-agent-skills-cli.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a069a9e4417d691194b4f0a3ec03b7238932c16d/source-notes/docs-github-copilot-agent-skills-cli.md",
-      "detectedAt": "2026-12-13T14:58:59+00:00"
-    },
-    {
-      "atSha": "a069a9e4417d691194b4f0a3ec03b7238932c16d",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a069a9e4417d691194b4f0a3ec03b7238932c16d/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-13T14:58:59+00:00"
-    }
-  ],
+  "changed": [],
   "events": [
     {
       "atSha": "a069a9e4417d691194b4f0a3ec03b7238932c16d",
@@ -760,7 +671,7 @@
       "detectedAt": "2026-12-07T00:06:43+00:00"
     }
   ],
-  "relevantCount": 11,
+  "relevantCount": 0,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

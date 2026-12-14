@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "2843f377a46872b94f3486394866e06b3ffecd08",
-  "previousSha": "a069a9e4417d691194b4f0a3ec03b7238932c16d",
-  "checkedAt": "2026-12-14T05:36:33+00:00",
-  "sourceCommitAt": "2026-12-13T16:11:29Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/a069a9e4417d691194b4f0a3ec03b7238932c16d...2843f377a46872b94f3486394866e06b3ffecd08",
+  "upstreamSha": "7d1f3c63360cb353fa3ea9f65977e3f0489a564f",
+  "previousSha": "2843f377a46872b94f3486394866e06b3ffecd08",
+  "checkedAt": "2026-12-14T23:22:31+00:00",
+  "sourceCommitAt": "2026-12-14T09:32:47Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/2843f377a46872b94f3486394866e06b3ffecd08...7d1f3c63360cb353fa3ea9f65977e3f0489a564f",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/2843f377a46872b94f3486394866e06b3ffecd08/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/7d1f3c63360cb353fa3ea9f65977e3f0489a564f/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -28,8 +28,57 @@
       "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities"
     }
   ],
-  "changed": [],
+  "changed": [
+    {
+      "atSha": "7d1f3c63360cb353fa3ea9f65977e3f0489a564f",
+      "path": "source-notes/blog-simonwillison-datasette-llama-server-local-llms.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/7d1f3c63360cb353fa3ea9f65977e3f0489a564f/source-notes/blog-simonwillison-datasette-llama-server-local-llms.md",
+      "detectedAt": "2026-12-14T23:22:31+00:00"
+    },
+    {
+      "atSha": "7d1f3c63360cb353fa3ea9f65977e3f0489a564f",
+      "path": "source-notes/blog-thoughtworks-sutcliff-beyond-copilots-run-agents-enterprise.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/7d1f3c63360cb353fa3ea9f65977e3f0489a564f/source-notes/blog-thoughtworks-sutcliff-beyond-copilots-run-agents-enterprise.md",
+      "detectedAt": "2026-12-14T23:22:31+00:00"
+    },
+    {
+      "atSha": "7d1f3c63360cb353fa3ea9f65977e3f0489a564f",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/7d1f3c63360cb353fa3ea9f65977e3f0489a564f/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-14T23:22:31+00:00"
+    }
+  ],
   "events": [
+    {
+      "atSha": "7d1f3c63360cb353fa3ea9f65977e3f0489a564f",
+      "path": "source-notes/blog-simonwillison-datasette-llama-server-local-llms.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/7d1f3c63360cb353fa3ea9f65977e3f0489a564f/source-notes/blog-simonwillison-datasette-llama-server-local-llms.md",
+      "detectedAt": "2026-12-14T23:22:31+00:00"
+    },
+    {
+      "atSha": "7d1f3c63360cb353fa3ea9f65977e3f0489a564f",
+      "path": "source-notes/blog-thoughtworks-sutcliff-beyond-copilots-run-agents-enterprise.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/7d1f3c63360cb353fa3ea9f65977e3f0489a564f/source-notes/blog-thoughtworks-sutcliff-beyond-copilots-run-agents-enterprise.md",
+      "detectedAt": "2026-12-14T23:22:31+00:00"
+    },
+    {
+      "atSha": "7d1f3c63360cb353fa3ea9f65977e3f0489a564f",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/7d1f3c63360cb353fa3ea9f65977e3f0489a564f/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-14T23:22:31+00:00"
+    },
     {
       "atSha": "a069a9e4417d691194b4f0a3ec03b7238932c16d",
       "path": "source-notes/blog-openai-shield-legacy-portal-computer-use.md",
@@ -645,33 +694,9 @@
       "priority": 70,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/054a9781bf65f33ef078d8df44b6ccdcf217ae1a/source-notes/blog-danluu-agentic-test-processes-llm-benchmarks.md",
       "detectedAt": "2026-12-07T00:06:43+00:00"
-    },
-    {
-      "atSha": "054a9781bf65f33ef078d8df44b6ccdcf217ae1a",
-      "path": "source-notes/blog-openai-harness-engineering-codex-million-lines.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/054a9781bf65f33ef078d8df44b6ccdcf217ae1a/source-notes/blog-openai-harness-engineering-codex-million-lines.md",
-      "detectedAt": "2026-12-07T00:06:43+00:00"
-    },
-    {
-      "atSha": "054a9781bf65f33ef078d8df44b6ccdcf217ae1a",
-      "path": "source-notes/blog-simonwillison-strongdm-software-factory.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/054a9781bf65f33ef078d8df44b6ccdcf217ae1a/source-notes/blog-simonwillison-strongdm-software-factory.md",
-      "detectedAt": "2026-12-07T00:06:43+00:00"
-    },
-    {
-      "atSha": "054a9781bf65f33ef078d8df44b6ccdcf217ae1a",
-      "path": "source-notes/blog-stanford-codex-kahana-built-by-agents-trusted-by-whom.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/054a9781bf65f33ef078d8df44b6ccdcf217ae1a/source-notes/blog-stanford-codex-kahana-built-by-agents-trusted-by-whom.md",
-      "detectedAt": "2026-12-07T00:06:43+00:00"
     }
   ],
-  "relevantCount": 0,
+  "relevantCount": 3,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

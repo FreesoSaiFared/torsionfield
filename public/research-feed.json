@@ -36,8 +36,20 @@
       "status": "live"
     }
   ],
-  "updatedAt": "2026-12-13T19:59:53.002651+00:00",
+  "updatedAt": "2026-12-14T22:50:50.013609+00:00",
   "items": [
+    {
+      "source": "Cloudflare",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "date": "2026-12-14T17:16:25+00:00"
+    },
+    {
+      "source": "Cloudflare",
+      "title": "Programmable Flow Protection is now generally available",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "date": "2026-12-14T14:00:00+00:00"
+    },
     {
       "source": "PortSwigger Research",
       "title": "Pwned as intended: weaponizing documentation at scale",
@@ -75,22 +87,10 @@
       "date": "2026-12-10T14:02:57+00:00"
     },
     {
-      "source": "Cloudflare",
-      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
-      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-      "date": "2026-12-10T14:00:00+00:00"
-    },
-    {
       "source": "Trail of Bits",
       "title": "Unpatched critical vulnerabilities in orjson",
       "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
       "date": "2026-12-10T12:00:00+00:00"
-    },
-    {
-      "source": "Cloudflare",
-      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "date": "2026-12-10T10:00:00+00:00"
     },
     {
       "source": "Unit 42",

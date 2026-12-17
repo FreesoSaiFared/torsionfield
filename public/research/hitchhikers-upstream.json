@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "f4ae8ad0504e9e95789b013755e76e874743001e",
-  "previousSha": "98797c06755059a200b4ff8cdfecb38f92c61707",
-  "checkedAt": "2026-12-17T07:08:29+00:00",
-  "sourceCommitAt": "2026-12-17T06:32:57Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/98797c06755059a200b4ff8cdfecb38f92c61707...f4ae8ad0504e9e95789b013755e76e874743001e",
+  "upstreamSha": "1fc980b7d9d19a920dcdce8d27db7e208c49bbfc",
+  "previousSha": "f4ae8ad0504e9e95789b013755e76e874743001e",
+  "checkedAt": "2026-12-17T14:35:06+00:00",
+  "sourceCommitAt": "2026-12-17T09:25:07Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/f4ae8ad0504e9e95789b013755e76e874743001e...1fc980b7d9d19a920dcdce8d27db7e208c49bbfc",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f4ae8ad0504e9e95789b013755e76e874743001e/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/1fc980b7d9d19a920dcdce8d27db7e208c49bbfc/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -30,31 +30,71 @@
   ],
   "changed": [
     {
-      "atSha": "f4ae8ad0504e9e95789b013755e76e874743001e",
-      "path": "source-notes/blog-google-adk-java2-graph-workflows.md",
+      "atSha": "1fc980b7d9d19a920dcdce8d27db7e208c49bbfc",
+      "path": "source-notes/blog-anthropic-claude-code-team-artifacts-ephemeral-living.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f4ae8ad0504e9e95789b013755e76e874743001e/source-notes/blog-google-adk-java2-graph-workflows.md",
-      "detectedAt": "2026-12-17T07:08:29+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/1fc980b7d9d19a920dcdce8d27db7e208c49bbfc/source-notes/blog-anthropic-claude-code-team-artifacts-ephemeral-living.md",
+      "detectedAt": "2026-12-17T14:35:06+00:00"
     },
     {
-      "atSha": "f4ae8ad0504e9e95789b013755e76e874743001e",
-      "path": "source-notes/blog-openai-gpt-6-2-astra-sol-launch.md",
+      "atSha": "1fc980b7d9d19a920dcdce8d27db7e208c49bbfc",
+      "path": "source-notes/blog-google-developers-harbor-sandbox-agent-evals.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f4ae8ad0504e9e95789b013755e76e874743001e/source-notes/blog-openai-gpt-6-2-astra-sol-launch.md",
-      "detectedAt": "2026-12-17T07:08:29+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/1fc980b7d9d19a920dcdce8d27db7e208c49bbfc/source-notes/blog-google-developers-harbor-sandbox-agent-evals.md",
+      "detectedAt": "2026-12-17T14:35:06+00:00"
     },
     {
-      "atSha": "f4ae8ad0504e9e95789b013755e76e874743001e",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f4ae8ad0504e9e95789b013755e76e874743001e/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-17T07:08:29+00:00"
+      "atSha": "1fc980b7d9d19a920dcdce8d27db7e208c49bbfc",
+      "path": "source-notes/blog-pragmaticengineer-orosz-jones-building-ai-agents.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/1fc980b7d9d19a920dcdce8d27db7e208c49bbfc/source-notes/blog-pragmaticengineer-orosz-jones-building-ai-agents.md",
+      "detectedAt": "2026-12-17T14:35:06+00:00"
+    },
+    {
+      "atSha": "1fc980b7d9d19a920dcdce8d27db7e208c49bbfc",
+      "path": "source-notes/blog-simonwillison-astra-is-a-beast-video-3d.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/1fc980b7d9d19a920dcdce8d27db7e208c49bbfc/source-notes/blog-simonwillison-astra-is-a-beast-video-3d.md",
+      "detectedAt": "2026-12-17T14:35:06+00:00"
     }
   ],
   "events": [
+    {
+      "atSha": "1fc980b7d9d19a920dcdce8d27db7e208c49bbfc",
+      "path": "source-notes/blog-anthropic-claude-code-team-artifacts-ephemeral-living.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/1fc980b7d9d19a920dcdce8d27db7e208c49bbfc/source-notes/blog-anthropic-claude-code-team-artifacts-ephemeral-living.md",
+      "detectedAt": "2026-12-17T14:35:06+00:00"
+    },
+    {
+      "atSha": "1fc980b7d9d19a920dcdce8d27db7e208c49bbfc",
+      "path": "source-notes/blog-google-developers-harbor-sandbox-agent-evals.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/1fc980b7d9d19a920dcdce8d27db7e208c49bbfc/source-notes/blog-google-developers-harbor-sandbox-agent-evals.md",
+      "detectedAt": "2026-12-17T14:35:06+00:00"
+    },
+    {
+      "atSha": "1fc980b7d9d19a920dcdce8d27db7e208c49bbfc",
+      "path": "source-notes/blog-pragmaticengineer-orosz-jones-building-ai-agents.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/1fc980b7d9d19a920dcdce8d27db7e208c49bbfc/source-notes/blog-pragmaticengineer-orosz-jones-building-ai-agents.md",
+      "detectedAt": "2026-12-17T14:35:06+00:00"
+    },
+    {
+      "atSha": "1fc980b7d9d19a920dcdce8d27db7e208c49bbfc",
+      "path": "source-notes/blog-simonwillison-astra-is-a-beast-video-3d.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/1fc980b7d9d19a920dcdce8d27db7e208c49bbfc/source-notes/blog-simonwillison-astra-is-a-beast-video-3d.md",
+      "detectedAt": "2026-12-17T14:35:06+00:00"
+    },
     {
       "atSha": "f4ae8ad0504e9e95789b013755e76e874743001e",
       "path": "source-notes/blog-google-adk-java2-graph-workflows.md",
@@ -662,41 +702,9 @@
       "priority": 88,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/6b562b375396ef62b45d68d31dade3ac52ffc8e2/agents/SMITH.md",
       "detectedAt": "2026-12-07T07:56:44+00:00"
-    },
-    {
-      "atSha": "6b562b375396ef62b45d68d31dade3ac52ffc8e2",
-      "path": "agents/GARDENER.md",
-      "change": "modified",
-      "priority": 84,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/6b562b375396ef62b45d68d31dade3ac52ffc8e2/agents/GARDENER.md",
-      "detectedAt": "2026-12-07T07:56:44+00:00"
-    },
-    {
-      "atSha": "6b562b375396ef62b45d68d31dade3ac52ffc8e2",
-      "path": "agents/BARD.md",
-      "change": "modified",
-      "priority": 78,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/6b562b375396ef62b45d68d31dade3ac52ffc8e2/agents/BARD.md",
-      "detectedAt": "2026-12-07T07:56:44+00:00"
-    },
-    {
-      "atSha": "6b562b375396ef62b45d68d31dade3ac52ffc8e2",
-      "path": ".github/workflows/gardener.yml",
-      "change": "modified",
-      "priority": 73,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/6b562b375396ef62b45d68d31dade3ac52ffc8e2/.github/workflows/gardener.yml",
-      "detectedAt": "2026-12-07T07:56:44+00:00"
-    },
-    {
-      "atSha": "6b562b375396ef62b45d68d31dade3ac52ffc8e2",
-      "path": ".github/workflows/guide-checks.yml",
-      "change": "added",
-      "priority": 73,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/6b562b375396ef62b45d68d31dade3ac52ffc8e2/.github/workflows/guide-checks.yml",
-      "detectedAt": "2026-12-07T07:56:44+00:00"
     }
   ],
-  "relevantCount": 3,
+  "relevantCount": 4,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

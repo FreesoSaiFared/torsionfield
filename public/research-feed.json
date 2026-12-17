@@ -36,8 +36,14 @@
       "status": "live"
     }
   ],
-  "updatedAt": "2026-12-16T16:02:58.935065+00:00",
+  "updatedAt": "2026-12-17T11:44:29.713233+00:00",
   "items": [
+    {
+      "source": "Unit 42",
+      "title": "The Future of OAuth Threats",
+      "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+      "date": "2026-12-16T23:00:45+00:00"
+    },
     {
       "source": "Cloudflare",
       "title": "A year in milliseconds: 2026 Radar Year in Review",
@@ -127,12 +133,6 @@
       "title": "A patching playbook built from 500+ merged fixes",
       "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
       "date": "2026-12-08T12:00:00+00:00"
-    },
-    {
-      "source": "Unit 42",
-      "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
-      "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
-      "date": "2026-12-07T23:00:42+00:00"
     },
     {
       "source": "PortSwigger Research",

@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "81ef1000052730aa9d7c638839cf34bdfe3dc09d",
-  "previousSha": "1fc980b7d9d19a920dcdce8d27db7e208c49bbfc",
-  "checkedAt": "2026-12-18T08:07:35+00:00",
-  "sourceCommitAt": "2026-12-18T07:26:59Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/1fc980b7d9d19a920dcdce8d27db7e208c49bbfc...81ef1000052730aa9d7c638839cf34bdfe3dc09d",
+  "upstreamSha": "31013fd5e68f2eb0f210937c50200116d3e2a1cf",
+  "previousSha": "81ef1000052730aa9d7c638839cf34bdfe3dc09d",
+  "checkedAt": "2026-12-18T14:57:53+00:00",
+  "sourceCommitAt": "2026-12-18T11:24:52Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/81ef1000052730aa9d7c638839cf34bdfe3dc09d...31013fd5e68f2eb0f210937c50200116d3e2a1cf",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/81ef1000052730aa9d7c638839cf34bdfe3dc09d/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/31013fd5e68f2eb0f210937c50200116d3e2a1cf/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -30,31 +30,55 @@
   ],
   "changed": [
     {
-      "atSha": "81ef1000052730aa9d7c638839cf34bdfe3dc09d",
-      "path": "source-notes/blog-claude-dev-hallie-rethinking-claude-code-best-practices.md",
+      "atSha": "31013fd5e68f2eb0f210937c50200116d3e2a1cf",
+      "path": "source-notes/blog-openai-research-acceleration-jagged-frontier.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/81ef1000052730aa9d7c638839cf34bdfe3dc09d/source-notes/blog-claude-dev-hallie-rethinking-claude-code-best-practices.md",
-      "detectedAt": "2026-12-18T08:07:35+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/31013fd5e68f2eb0f210937c50200116d3e2a1cf/source-notes/blog-openai-research-acceleration-jagged-frontier.md",
+      "detectedAt": "2026-12-18T14:57:53+00:00"
     },
     {
-      "atSha": "81ef1000052730aa9d7c638839cf34bdfe3dc09d",
-      "path": "source-notes/blog-openai-inside-the-codex-sandbox.md",
+      "atSha": "31013fd5e68f2eb0f210937c50200116d3e2a1cf",
+      "path": "source-notes/blog-sourcegraph-dorfman-nextjs-cve-2025-29927-middleware-bypass.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/81ef1000052730aa9d7c638839cf34bdfe3dc09d/source-notes/blog-openai-inside-the-codex-sandbox.md",
-      "detectedAt": "2026-12-18T08:07:35+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/31013fd5e68f2eb0f210937c50200116d3e2a1cf/source-notes/blog-sourcegraph-dorfman-nextjs-cve-2025-29927-middleware-bypass.md",
+      "detectedAt": "2026-12-18T14:57:53+00:00"
     },
     {
-      "atSha": "81ef1000052730aa9d7c638839cf34bdfe3dc09d",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/81ef1000052730aa9d7c638839cf34bdfe3dc09d/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-18T08:07:35+00:00"
+      "atSha": "31013fd5e68f2eb0f210937c50200116d3e2a1cf",
+      "path": "source-notes/blog-sourcegraph-dorfman-nodejs-cve-2026-143945-find-node-26-apps.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/31013fd5e68f2eb0f210937c50200116d3e2a1cf/source-notes/blog-sourcegraph-dorfman-nodejs-cve-2026-143945-find-node-26-apps.md",
+      "detectedAt": "2026-12-18T14:57:53+00:00"
     }
   ],
   "events": [
+    {
+      "atSha": "31013fd5e68f2eb0f210937c50200116d3e2a1cf",
+      "path": "source-notes/blog-openai-research-acceleration-jagged-frontier.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/31013fd5e68f2eb0f210937c50200116d3e2a1cf/source-notes/blog-openai-research-acceleration-jagged-frontier.md",
+      "detectedAt": "2026-12-18T14:57:53+00:00"
+    },
+    {
+      "atSha": "31013fd5e68f2eb0f210937c50200116d3e2a1cf",
+      "path": "source-notes/blog-sourcegraph-dorfman-nextjs-cve-2025-29927-middleware-bypass.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/31013fd5e68f2eb0f210937c50200116d3e2a1cf/source-notes/blog-sourcegraph-dorfman-nextjs-cve-2025-29927-middleware-bypass.md",
+      "detectedAt": "2026-12-18T14:57:53+00:00"
+    },
+    {
+      "atSha": "31013fd5e68f2eb0f210937c50200116d3e2a1cf",
+      "path": "source-notes/blog-sourcegraph-dorfman-nodejs-cve-2026-143945-find-node-26-apps.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/31013fd5e68f2eb0f210937c50200116d3e2a1cf/source-notes/blog-sourcegraph-dorfman-nodejs-cve-2026-143945-find-node-26-apps.md",
+      "detectedAt": "2026-12-18T14:57:53+00:00"
+    },
     {
       "atSha": "81ef1000052730aa9d7c638839cf34bdfe3dc09d",
       "path": "source-notes/blog-claude-dev-hallie-rethinking-claude-code-best-practices.md",
@@ -670,30 +694,6 @@
       "priority": 70,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/34ab2533749d1c3b0a32f883675a3c42c5dac7ae/source-notes/failure-wiz-black-october-ai-developer-platforms.md",
       "detectedAt": "2026-12-07T21:45:35+00:00"
-    },
-    {
-      "atSha": "34ab2533749d1c3b0a32f883675a3c42c5dac7ae",
-      "path": "source-notes/failure-wiz-teampcp-post-compromise-attacks.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/34ab2533749d1c3b0a32f883675a3c42c5dac7ae/source-notes/failure-wiz-teampcp-post-compromise-attacks.md",
-      "detectedAt": "2026-12-07T21:45:35+00:00"
-    },
-    {
-      "atSha": "34ab2533749d1c3b0a32f883675a3c42c5dac7ae",
-      "path": "source-notes/paper-dossantos-agentsmd-configuration-smells.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/34ab2533749d1c3b0a32f883675a3c42c5dac7ae/source-notes/paper-dossantos-agentsmd-configuration-smells.md",
-      "detectedAt": "2026-12-07T21:45:35+00:00"
-    },
-    {
-      "atSha": "6b562b375396ef62b45d68d31dade3ac52ffc8e2",
-      "path": "CONTRADICTIONS.md",
-      "change": "modified",
-      "priority": 94,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/6b562b375396ef62b45d68d31dade3ac52ffc8e2/CONTRADICTIONS.md",
-      "detectedAt": "2026-12-07T07:56:44+00:00"
     }
   ],
   "relevantCount": 3,

@@ -36,8 +36,14 @@
       "status": "live"
     }
   ],
-  "updatedAt": "2026-12-17T11:44:29.713233+00:00",
+  "updatedAt": "2026-12-18T11:25:44.982865+00:00",
   "items": [
+    {
+      "source": "PortSwigger Research",
+      "title": "What damage can you do with response header injection?",
+      "url": "https://portswigger.net/research/response-header-injection",
+      "date": "2026-12-17T13:56:31+00:00"
+    },
     {
       "source": "Unit 42",
       "title": "The Future of OAuth Threats",
@@ -151,12 +157,6 @@
       "title": "Answering your questions about Anthropic's lattice cryptography results",
       "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
       "date": "2026-12-01T18:30:00+00:00"
-    },
-    {
-      "source": "PortSwigger Research",
-      "title": "The bug bounty website that tried to hack me",
-      "url": "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
-      "date": "2026-11-30T15:41:06+00:00"
     },
     {
       "source": "SentinelLABS",

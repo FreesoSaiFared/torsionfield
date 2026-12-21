@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "4d2c4ce6383839918a5534e882d227d30d745758",
-  "previousSha": "237d326b2a2606615d72e1f1b247337ca4946941",
-  "checkedAt": "2026-12-20T17:41:41+00:00",
-  "sourceCommitAt": "2026-12-20T16:13:17Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/237d326b2a2606615d72e1f1b247337ca4946941...4d2c4ce6383839918a5534e882d227d30d745758",
+  "upstreamSha": "70bac6db1599c2d33d4f11ea81add4785f826c86",
+  "previousSha": "4d2c4ce6383839918a5534e882d227d30d745758",
+  "checkedAt": "2026-12-21T07:08:54+00:00",
+  "sourceCommitAt": "2026-12-21T06:42:06Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/4d2c4ce6383839918a5534e882d227d30d745758...70bac6db1599c2d33d4f11ea81add4785f826c86",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/4d2c4ce6383839918a5534e882d227d30d745758/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/70bac6db1599c2d33d4f11ea81add4785f826c86/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -28,8 +28,41 @@
       "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities"
     }
   ],
-  "changed": [],
+  "changed": [
+    {
+      "atSha": "70bac6db1599c2d33d4f11ea81add4785f826c86",
+      "path": "source-notes/blog-latentspace-curn-apify-agentic-commerce.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/70bac6db1599c2d33d4f11ea81add4785f826c86/source-notes/blog-latentspace-curn-apify-agentic-commerce.md",
+      "detectedAt": "2026-12-21T07:08:54+00:00"
+    },
+    {
+      "atSha": "70bac6db1599c2d33d4f11ea81add4785f826c86",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/70bac6db1599c2d33d4f11ea81add4785f826c86/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-21T07:08:54+00:00"
+    }
+  ],
   "events": [
+    {
+      "atSha": "70bac6db1599c2d33d4f11ea81add4785f826c86",
+      "path": "source-notes/blog-latentspace-curn-apify-agentic-commerce.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/70bac6db1599c2d33d4f11ea81add4785f826c86/source-notes/blog-latentspace-curn-apify-agentic-commerce.md",
+      "detectedAt": "2026-12-21T07:08:54+00:00"
+    },
+    {
+      "atSha": "70bac6db1599c2d33d4f11ea81add4785f826c86",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/70bac6db1599c2d33d4f11ea81add4785f826c86/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-21T07:08:54+00:00"
+    },
     {
       "atSha": "237d326b2a2606615d72e1f1b247337ca4946941",
       "path": "source-notes/blog-anthropic-claude-code-routines.md",
@@ -653,25 +686,9 @@
       "priority": 60,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/fc82899d83b5e9541172d2a9bb80db679906dae5/registry/trusted-feeds-state.json",
       "detectedAt": "2026-12-09T18:50:24+00:00"
-    },
-    {
-      "atSha": "8821df46dcedc069e7a5ca11f41fb3e31d399b46",
-      "path": "source-notes/blog-anthropic-fde-ideas-to-ai-agents.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/8821df46dcedc069e7a5ca11f41fb3e31d399b46/source-notes/blog-anthropic-fde-ideas-to-ai-agents.md",
-      "detectedAt": "2026-12-08T07:36:31+00:00"
-    },
-    {
-      "atSha": "8821df46dcedc069e7a5ca11f41fb3e31d399b46",
-      "path": "source-notes/blog-google-developers-longitudinal-simulation-health-agents.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/8821df46dcedc069e7a5ca11f41fb3e31d399b46/source-notes/blog-google-developers-longitudinal-simulation-health-agents.md",
-      "detectedAt": "2026-12-08T07:36:31+00:00"
     }
   ],
-  "relevantCount": 0,
+  "relevantCount": 2,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

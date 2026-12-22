@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "082b5ca2725af24eacaecf921de153020bbe66e0",
-  "previousSha": "70bac6db1599c2d33d4f11ea81add4785f826c86",
-  "checkedAt": "2026-12-21T17:10:04+00:00",
-  "sourceCommitAt": "2026-12-21T07:26:21Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/70bac6db1599c2d33d4f11ea81add4785f826c86...082b5ca2725af24eacaecf921de153020bbe66e0",
+  "upstreamSha": "c89a376239f9632f3d9f536b6b6a4d955ab77ee0",
+  "previousSha": "082b5ca2725af24eacaecf921de153020bbe66e0",
+  "checkedAt": "2026-12-22T06:34:25+00:00",
+  "sourceCommitAt": "2026-12-22T06:33:48Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/082b5ca2725af24eacaecf921de153020bbe66e0...c89a376239f9632f3d9f536b6b6a4d955ab77ee0",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/082b5ca2725af24eacaecf921de153020bbe66e0/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/c89a376239f9632f3d9f536b6b6a4d955ab77ee0/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -28,8 +28,41 @@
       "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities"
     }
   ],
-  "changed": [],
+  "changed": [
+    {
+      "atSha": "c89a376239f9632f3d9f536b6b6a4d955ab77ee0",
+      "path": "source-notes/blog-ghaw-agent-of-the-day-2026-12-21.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/c89a376239f9632f3d9f536b6b6a4d955ab77ee0/source-notes/blog-ghaw-agent-of-the-day-2026-12-21.md",
+      "detectedAt": "2026-12-22T06:34:25+00:00"
+    },
+    {
+      "atSha": "c89a376239f9632f3d9f536b6b6a4d955ab77ee0",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/c89a376239f9632f3d9f536b6b6a4d955ab77ee0/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-22T06:34:25+00:00"
+    }
+  ],
   "events": [
+    {
+      "atSha": "c89a376239f9632f3d9f536b6b6a4d955ab77ee0",
+      "path": "source-notes/blog-ghaw-agent-of-the-day-2026-12-21.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/c89a376239f9632f3d9f536b6b6a4d955ab77ee0/source-notes/blog-ghaw-agent-of-the-day-2026-12-21.md",
+      "detectedAt": "2026-12-22T06:34:25+00:00"
+    },
+    {
+      "atSha": "c89a376239f9632f3d9f536b6b6a4d955ab77ee0",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/c89a376239f9632f3d9f536b6b6a4d955ab77ee0/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-22T06:34:25+00:00"
+    },
     {
       "atSha": "70bac6db1599c2d33d4f11ea81add4785f826c86",
       "path": "source-notes/blog-latentspace-curn-apify-agentic-commerce.md",
@@ -653,25 +686,9 @@
       "priority": 70,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/fc82899d83b5e9541172d2a9bb80db679906dae5/source-notes/blog-openai-jiostar-ai-discovery-evals-maker-checker.md",
       "detectedAt": "2026-12-09T18:50:24+00:00"
-    },
-    {
-      "atSha": "fc82899d83b5e9541172d2a9bb80db679906dae5",
-      "path": "source-notes/blog-simonwillison-llm-ui-smells.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/fc82899d83b5e9541172d2a9bb80db679906dae5/source-notes/blog-simonwillison-llm-ui-smells.md",
-      "detectedAt": "2026-12-09T18:50:24+00:00"
-    },
-    {
-      "atSha": "fc82899d83b5e9541172d2a9bb80db679906dae5",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/fc82899d83b5e9541172d2a9bb80db679906dae5/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-09T18:50:24+00:00"
     }
   ],
-  "relevantCount": 0,
+  "relevantCount": 2,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

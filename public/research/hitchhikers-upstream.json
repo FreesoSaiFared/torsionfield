@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "c89a376239f9632f3d9f536b6b6a4d955ab77ee0",
-  "previousSha": "082b5ca2725af24eacaecf921de153020bbe66e0",
-  "checkedAt": "2026-12-22T06:34:25+00:00",
-  "sourceCommitAt": "2026-12-22T06:33:48Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/082b5ca2725af24eacaecf921de153020bbe66e0...c89a376239f9632f3d9f536b6b6a4d955ab77ee0",
+  "upstreamSha": "23f5ac5e44089fea3ece2bf55f5ffe869edf63a7",
+  "previousSha": "c89a376239f9632f3d9f536b6b6a4d955ab77ee0",
+  "checkedAt": "2026-12-22T14:33:59+00:00",
+  "sourceCommitAt": "2026-12-22T09:26:21Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/c89a376239f9632f3d9f536b6b6a4d955ab77ee0...23f5ac5e44089fea3ece2bf55f5ffe869edf63a7",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/c89a376239f9632f3d9f536b6b6a4d955ab77ee0/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/23f5ac5e44089fea3ece2bf55f5ffe869edf63a7/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -30,23 +30,39 @@
   ],
   "changed": [
     {
-      "atSha": "c89a376239f9632f3d9f536b6b6a4d955ab77ee0",
-      "path": "source-notes/blog-ghaw-agent-of-the-day-2026-12-21.md",
+      "atSha": "23f5ac5e44089fea3ece2bf55f5ffe869edf63a7",
+      "path": "source-notes/blog-openai-cisco-shirudo-ebpf-shields.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/c89a376239f9632f3d9f536b6b6a4d955ab77ee0/source-notes/blog-ghaw-agent-of-the-day-2026-12-21.md",
-      "detectedAt": "2026-12-22T06:34:25+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/23f5ac5e44089fea3ece2bf55f5ffe869edf63a7/source-notes/blog-openai-cisco-shirudo-ebpf-shields.md",
+      "detectedAt": "2026-12-22T14:33:59+00:00"
     },
     {
-      "atSha": "c89a376239f9632f3d9f536b6b6a4d955ab77ee0",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/c89a376239f9632f3d9f536b6b6a4d955ab77ee0/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-22T06:34:25+00:00"
+      "atSha": "23f5ac5e44089fea3ece2bf55f5ffe869edf63a7",
+      "path": "source-notes/blog-openai-ifood-remote-agents-platform.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/23f5ac5e44089fea3ece2bf55f5ffe869edf63a7/source-notes/blog-openai-ifood-remote-agents-platform.md",
+      "detectedAt": "2026-12-22T14:33:59+00:00"
     }
   ],
   "events": [
+    {
+      "atSha": "23f5ac5e44089fea3ece2bf55f5ffe869edf63a7",
+      "path": "source-notes/blog-openai-cisco-shirudo-ebpf-shields.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/23f5ac5e44089fea3ece2bf55f5ffe869edf63a7/source-notes/blog-openai-cisco-shirudo-ebpf-shields.md",
+      "detectedAt": "2026-12-22T14:33:59+00:00"
+    },
+    {
+      "atSha": "23f5ac5e44089fea3ece2bf55f5ffe869edf63a7",
+      "path": "source-notes/blog-openai-ifood-remote-agents-platform.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/23f5ac5e44089fea3ece2bf55f5ffe869edf63a7/source-notes/blog-openai-ifood-remote-agents-platform.md",
+      "detectedAt": "2026-12-22T14:33:59+00:00"
+    },
     {
       "atSha": "c89a376239f9632f3d9f536b6b6a4d955ab77ee0",
       "path": "source-notes/blog-ghaw-agent-of-the-day-2026-12-21.md",
@@ -669,22 +685,6 @@
       "change": "added",
       "priority": 70,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/fc82899d83b5e9541172d2a9bb80db679906dae5/source-notes/blog-anthropic-quickbooks-in-claude-plugin.md",
-      "detectedAt": "2026-12-09T18:50:24+00:00"
-    },
-    {
-      "atSha": "fc82899d83b5e9541172d2a9bb80db679906dae5",
-      "path": "source-notes/blog-google-gemini-enterprise-m2m-agent-access.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/fc82899d83b5e9541172d2a9bb80db679906dae5/source-notes/blog-google-gemini-enterprise-m2m-agent-access.md",
-      "detectedAt": "2026-12-09T18:50:24+00:00"
-    },
-    {
-      "atSha": "fc82899d83b5e9541172d2a9bb80db679906dae5",
-      "path": "source-notes/blog-openai-jiostar-ai-discovery-evals-maker-checker.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/fc82899d83b5e9541172d2a9bb80db679906dae5/source-notes/blog-openai-jiostar-ai-discovery-evals-maker-checker.md",
       "detectedAt": "2026-12-09T18:50:24+00:00"
     }
   ],

@@ -36,8 +36,44 @@
       "status": "live"
     }
   ],
-  "updatedAt": "2026-12-22T12:46:04.474345+00:00",
+  "updatedAt": "2026-12-23T12:24:54.809794+00:00",
   "items": [
+    {
+      "source": "Trail of Bits",
+      "title": "It’s 10 p.m. Do you know what your crypto is doing?",
+      "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
+      "date": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "source": "Unit 42",
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+      "date": "2026-12-22T23:00:48+00:00"
+    },
+    {
+      "source": "Cloudflare",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "date": "2026-12-22T20:50:57+00:00"
+    },
+    {
+      "source": "Cloudflare",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "date": "2026-12-22T18:28:16+00:00"
+    },
+    {
+      "source": "Cloudflare",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "date": "2026-12-22T17:10:18+00:00"
+    },
+    {
+      "source": "PortSwigger Research",
+      "title": "XSS golfing with AI",
+      "url": "https://portswigger.net/research/xss-golfing-with-ai",
+      "date": "2026-12-22T13:55:03+00:00"
+    },
     {
       "source": "Trail of Bits",
       "title": "Escaping the Lean web editor's sandbox",
@@ -81,27 +117,9 @@
       "date": "2026-12-16T23:00:45+00:00"
     },
     {
-      "source": "Cloudflare",
-      "title": "A year in milliseconds: 2026 Radar Year in Review",
-      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-      "date": "2026-12-16T14:01:07+00:00"
-    },
-    {
       "source": "SentinelLABS",
       "title": "LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI",
       "url": "https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/",
-      "date": "2026-12-16T14:00:00+00:00"
-    },
-    {
-      "source": "Cloudflare",
-      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-      "date": "2026-12-16T14:00:00+00:00"
-    },
-    {
-      "source": "Cloudflare",
-      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
-      "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
       "date": "2026-12-16T14:00:00+00:00"
     },
     {
@@ -109,12 +127,6 @@
       "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
       "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
       "date": "2026-12-15T15:00:08+00:00"
-    },
-    {
-      "source": "Unit 42",
-      "title": "Booba Project: A New Extortion Group Targeting Healthcare",
-      "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
-      "date": "2026-12-14T23:00:26+00:00"
     },
     {
       "source": "PortSwigger Research",
@@ -147,12 +159,6 @@
       "date": "2026-12-08T12:00:00+00:00"
     },
     {
-      "source": "PortSwigger Research",
-      "title": "HyperText Mischief Language",
-      "url": "https://portswigger.net/research/hypertext-mischief-language",
-      "date": "2026-12-02T14:30:00+00:00"
-    },
-    {
       "source": "SentinelLABS",
       "title": "LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute",
       "url": "https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/",
@@ -181,12 +187,6 @@
       "title": "LABScon26 Replay | Let’s Get Physical: Why Cybersecurity Needs Hardware-Based Security to Survive AI",
       "url": "https://www.sentinelone.com/labs/labscon26-replay-let-s-get-physical-why-cybersecurity-needs-hardware-based-security-to-survive-ai/",
       "date": "2026-11-12T14:00:02+00:00"
-    },
-    {
-      "source": "Trail of Bits",
-      "title": "After Binance, check what your signing systems can approve",
-      "url": "https://blog.trailofbits.com/2026/11/06/after-binance-check-what-your-signing-systems-can-approve/",
-      "date": "2026-11-06T12:00:00+00:00"
     },
     {
       "source": "watchTowr Labs",

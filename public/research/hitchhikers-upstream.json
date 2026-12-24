@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "2f9d21afb59315bb99425383b218c6e047ba9bc5",
-  "previousSha": "9cd42564f328452ee45a770e111ed2613e89b8d2",
-  "checkedAt": "2026-12-24T00:45:57+00:00",
-  "sourceCommitAt": "2026-12-24T00:09:12Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/9cd42564f328452ee45a770e111ed2613e89b8d2...2f9d21afb59315bb99425383b218c6e047ba9bc5",
+  "upstreamSha": "f4181b833e3516523f3a30a5251fadfb4e3153ec",
+  "previousSha": "2f9d21afb59315bb99425383b218c6e047ba9bc5",
+  "checkedAt": "2026-12-24T07:19:38+00:00",
+  "sourceCommitAt": "2026-12-24T06:33:57Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/2f9d21afb59315bb99425383b218c6e047ba9bc5...f4181b833e3516523f3a30a5251fadfb4e3153ec",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/2f9d21afb59315bb99425383b218c6e047ba9bc5/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f4181b833e3516523f3a30a5251fadfb4e3153ec/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -28,8 +28,57 @@
       "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities"
     }
   ],
-  "changed": [],
+  "changed": [
+    {
+      "atSha": "f4181b833e3516523f3a30a5251fadfb4e3153ec",
+      "path": "source-notes/blog-latentspace-rai-decision-models-security.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f4181b833e3516523f3a30a5251fadfb4e3153ec/source-notes/blog-latentspace-rai-decision-models-security.md",
+      "detectedAt": "2026-12-24T07:19:38+00:00"
+    },
+    {
+      "atSha": "f4181b833e3516523f3a30a5251fadfb4e3153ec",
+      "path": "source-notes/blog-openai-gpt6-intrinsic-protein-design.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f4181b833e3516523f3a30a5251fadfb4e3153ec/source-notes/blog-openai-gpt6-intrinsic-protein-design.md",
+      "detectedAt": "2026-12-24T07:19:38+00:00"
+    },
+    {
+      "atSha": "f4181b833e3516523f3a30a5251fadfb4e3153ec",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f4181b833e3516523f3a30a5251fadfb4e3153ec/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-24T07:19:38+00:00"
+    }
+  ],
   "events": [
+    {
+      "atSha": "f4181b833e3516523f3a30a5251fadfb4e3153ec",
+      "path": "source-notes/blog-latentspace-rai-decision-models-security.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f4181b833e3516523f3a30a5251fadfb4e3153ec/source-notes/blog-latentspace-rai-decision-models-security.md",
+      "detectedAt": "2026-12-24T07:19:38+00:00"
+    },
+    {
+      "atSha": "f4181b833e3516523f3a30a5251fadfb4e3153ec",
+      "path": "source-notes/blog-openai-gpt6-intrinsic-protein-design.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f4181b833e3516523f3a30a5251fadfb4e3153ec/source-notes/blog-openai-gpt6-intrinsic-protein-design.md",
+      "detectedAt": "2026-12-24T07:19:38+00:00"
+    },
+    {
+      "atSha": "f4181b833e3516523f3a30a5251fadfb4e3153ec",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f4181b833e3516523f3a30a5251fadfb4e3153ec/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-24T07:19:38+00:00"
+    },
     {
       "atSha": "9cd42564f328452ee45a770e111ed2613e89b8d2",
       "path": "source-notes/blog-anthropic-claude-opus-5-6-and-sonnet-5-6.md",
@@ -645,33 +694,9 @@
       "priority": 60,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f133414dcd33a45c038c766518a9da8b882c74fd/registry/trusted-feeds-state.json",
       "detectedAt": "2026-12-11T17:59:47+00:00"
-    },
-    {
-      "atSha": "93b118682599a44cefc0d7f5ee016812affc1fce",
-      "path": "source-notes/blog-latentspace-canva-models-evals-mcp.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/93b118682599a44cefc0d7f5ee016812affc1fce/source-notes/blog-latentspace-canva-models-evals-mcp.md",
-      "detectedAt": "2026-12-11T01:57:37+00:00"
-    },
-    {
-      "atSha": "93b118682599a44cefc0d7f5ee016812affc1fce",
-      "path": "source-notes/blog-simonwillison-cohere-transcribe-2-live.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/93b118682599a44cefc0d7f5ee016812affc1fce/source-notes/blog-simonwillison-cohere-transcribe-2-live.md",
-      "detectedAt": "2026-12-11T01:57:37+00:00"
-    },
-    {
-      "atSha": "93b118682599a44cefc0d7f5ee016812affc1fce",
-      "path": "source-notes/blog-sourcegraph-dorfman-nemesiis-aspnet-find-affected-apps.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/93b118682599a44cefc0d7f5ee016812affc1fce/source-notes/blog-sourcegraph-dorfman-nemesiis-aspnet-find-affected-apps.md",
-      "detectedAt": "2026-12-11T01:57:37+00:00"
     }
   ],
-  "relevantCount": 0,
+  "relevantCount": 3,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

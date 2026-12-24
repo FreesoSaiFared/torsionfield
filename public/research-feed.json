@@ -36,8 +36,20 @@
       "status": "live"
     }
   ],
-  "updatedAt": "2026-12-23T12:24:54.809794+00:00",
+  "updatedAt": "2026-12-24T12:34:02.292743+00:00",
   "items": [
+    {
+      "source": "Unit 42",
+      "title": "2026 Wrapped: Unit 42 Insights Edition",
+      "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+      "date": "2026-12-23T23:00:36+00:00"
+    },
+    {
+      "source": "Cloudflare",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "date": "2026-12-23T20:11:04+00:00"
+    },
     {
       "source": "Trail of Bits",
       "title": "It’s 10 p.m. Do you know what your crypto is doing?",
@@ -93,12 +105,6 @@
       "date": "2026-12-21T14:00:00+00:00"
     },
     {
-      "source": "Cloudflare",
-      "title": "Observing BGP during an RPKI outage",
-      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-      "date": "2026-12-18T16:45:08+00:00"
-    },
-    {
       "source": "Unit 42",
       "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
       "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
@@ -121,12 +127,6 @@
       "title": "LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI",
       "url": "https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/",
       "date": "2026-12-16T14:00:00+00:00"
-    },
-    {
-      "source": "Unit 42",
-      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "date": "2026-12-15T15:00:08+00:00"
     },
     {
       "source": "PortSwigger Research",

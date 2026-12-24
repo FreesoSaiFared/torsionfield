@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "f4181b833e3516523f3a30a5251fadfb4e3153ec",
-  "previousSha": "2f9d21afb59315bb99425383b218c6e047ba9bc5",
-  "checkedAt": "2026-12-24T07:19:38+00:00",
-  "sourceCommitAt": "2026-12-24T06:33:57Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/2f9d21afb59315bb99425383b218c6e047ba9bc5...f4181b833e3516523f3a30a5251fadfb4e3153ec",
+  "upstreamSha": "5c9e3d4ad1e2509e7ab95b4c5e919e9218ddb9ae",
+  "previousSha": "f4181b833e3516523f3a30a5251fadfb4e3153ec",
+  "checkedAt": "2026-12-24T15:04:21+00:00",
+  "sourceCommitAt": "2026-12-24T07:26:02Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/f4181b833e3516523f3a30a5251fadfb4e3153ec...5c9e3d4ad1e2509e7ab95b4c5e919e9218ddb9ae",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f4181b833e3516523f3a30a5251fadfb4e3153ec/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/5c9e3d4ad1e2509e7ab95b4c5e919e9218ddb9ae/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -30,31 +30,23 @@
   ],
   "changed": [
     {
-      "atSha": "f4181b833e3516523f3a30a5251fadfb4e3153ec",
-      "path": "source-notes/blog-latentspace-rai-decision-models-security.md",
+      "atSha": "5c9e3d4ad1e2509e7ab95b4c5e919e9218ddb9ae",
+      "path": "source-notes/blog-openai-astra-distant-planets-search.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f4181b833e3516523f3a30a5251fadfb4e3153ec/source-notes/blog-latentspace-rai-decision-models-security.md",
-      "detectedAt": "2026-12-24T07:19:38+00:00"
-    },
-    {
-      "atSha": "f4181b833e3516523f3a30a5251fadfb4e3153ec",
-      "path": "source-notes/blog-openai-gpt6-intrinsic-protein-design.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f4181b833e3516523f3a30a5251fadfb4e3153ec/source-notes/blog-openai-gpt6-intrinsic-protein-design.md",
-      "detectedAt": "2026-12-24T07:19:38+00:00"
-    },
-    {
-      "atSha": "f4181b833e3516523f3a30a5251fadfb4e3153ec",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f4181b833e3516523f3a30a5251fadfb4e3153ec/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-24T07:19:38+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/5c9e3d4ad1e2509e7ab95b4c5e919e9218ddb9ae/source-notes/blog-openai-astra-distant-planets-search.md",
+      "detectedAt": "2026-12-24T15:04:21+00:00"
     }
   ],
   "events": [
+    {
+      "atSha": "5c9e3d4ad1e2509e7ab95b4c5e919e9218ddb9ae",
+      "path": "source-notes/blog-openai-astra-distant-planets-search.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/5c9e3d4ad1e2509e7ab95b4c5e919e9218ddb9ae/source-notes/blog-openai-astra-distant-planets-search.md",
+      "detectedAt": "2026-12-24T15:04:21+00:00"
+    },
     {
       "atSha": "f4181b833e3516523f3a30a5251fadfb4e3153ec",
       "path": "source-notes/blog-latentspace-rai-decision-models-security.md",
@@ -686,17 +678,9 @@
       "priority": 70,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f133414dcd33a45c038c766518a9da8b882c74fd/source-notes/blog-anthropic-political-economy-multi-agent-governance.md",
       "detectedAt": "2026-12-11T17:59:47+00:00"
-    },
-    {
-      "atSha": "f133414dcd33a45c038c766518a9da8b882c74fd",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f133414dcd33a45c038c766518a9da8b882c74fd/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-11T17:59:47+00:00"
     }
   ],
-  "relevantCount": 3,
+  "relevantCount": 1,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "5c9e3d4ad1e2509e7ab95b4c5e919e9218ddb9ae",
-  "previousSha": "f4181b833e3516523f3a30a5251fadfb4e3153ec",
-  "checkedAt": "2026-12-24T15:04:21+00:00",
-  "sourceCommitAt": "2026-12-24T07:26:02Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/f4181b833e3516523f3a30a5251fadfb4e3153ec...5c9e3d4ad1e2509e7ab95b4c5e919e9218ddb9ae",
+  "upstreamSha": "f024bb4f02e3903c1e13f8c30a218ea51d8cb393",
+  "previousSha": "5c9e3d4ad1e2509e7ab95b4c5e919e9218ddb9ae",
+  "checkedAt": "2026-12-25T07:36:17+00:00",
+  "sourceCommitAt": "2026-12-25T06:34:42Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/5c9e3d4ad1e2509e7ab95b4c5e919e9218ddb9ae...f024bb4f02e3903c1e13f8c30a218ea51d8cb393",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/5c9e3d4ad1e2509e7ab95b4c5e919e9218ddb9ae/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f024bb4f02e3903c1e13f8c30a218ea51d8cb393/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -30,15 +30,55 @@
   ],
   "changed": [
     {
-      "atSha": "5c9e3d4ad1e2509e7ab95b4c5e919e9218ddb9ae",
-      "path": "source-notes/blog-openai-astra-distant-planets-search.md",
+      "atSha": "f024bb4f02e3903c1e13f8c30a218ea51d8cb393",
+      "path": "source-notes/blog-ghaw-agent-of-the-day-2026-12-24.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/5c9e3d4ad1e2509e7ab95b4c5e919e9218ddb9ae/source-notes/blog-openai-astra-distant-planets-search.md",
-      "detectedAt": "2026-12-24T15:04:21+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f024bb4f02e3903c1e13f8c30a218ea51d8cb393/source-notes/blog-ghaw-agent-of-the-day-2026-12-24.md",
+      "detectedAt": "2026-12-25T07:36:17+00:00"
+    },
+    {
+      "atSha": "f024bb4f02e3903c1e13f8c30a218ea51d8cb393",
+      "path": "source-notes/blog-vercel-mcp-ai-gateway-models.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f024bb4f02e3903c1e13f8c30a218ea51d8cb393/source-notes/blog-vercel-mcp-ai-gateway-models.md",
+      "detectedAt": "2026-12-25T07:36:17+00:00"
+    },
+    {
+      "atSha": "f024bb4f02e3903c1e13f8c30a218ea51d8cb393",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f024bb4f02e3903c1e13f8c30a218ea51d8cb393/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-25T07:36:17+00:00"
     }
   ],
   "events": [
+    {
+      "atSha": "f024bb4f02e3903c1e13f8c30a218ea51d8cb393",
+      "path": "source-notes/blog-ghaw-agent-of-the-day-2026-12-24.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f024bb4f02e3903c1e13f8c30a218ea51d8cb393/source-notes/blog-ghaw-agent-of-the-day-2026-12-24.md",
+      "detectedAt": "2026-12-25T07:36:17+00:00"
+    },
+    {
+      "atSha": "f024bb4f02e3903c1e13f8c30a218ea51d8cb393",
+      "path": "source-notes/blog-vercel-mcp-ai-gateway-models.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f024bb4f02e3903c1e13f8c30a218ea51d8cb393/source-notes/blog-vercel-mcp-ai-gateway-models.md",
+      "detectedAt": "2026-12-25T07:36:17+00:00"
+    },
+    {
+      "atSha": "f024bb4f02e3903c1e13f8c30a218ea51d8cb393",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f024bb4f02e3903c1e13f8c30a218ea51d8cb393/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-25T07:36:17+00:00"
+    },
     {
       "atSha": "5c9e3d4ad1e2509e7ab95b4c5e919e9218ddb9ae",
       "path": "source-notes/blog-openai-astra-distant-planets-search.md",
@@ -654,33 +694,9 @@
       "priority": 70,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/source-notes/blog-thoughtworks-soni-mcp-code-mode-over-sdk.md",
       "detectedAt": "2026-12-12T09:25:38+00:00"
-    },
-    {
-      "atSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
-      "path": "source-notes/docs-cognition-agent-memory-repo.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/source-notes/docs-cognition-agent-memory-repo.md",
-      "detectedAt": "2026-12-12T09:25:38+00:00"
-    },
-    {
-      "atSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-12T09:25:38+00:00"
-    },
-    {
-      "atSha": "f133414dcd33a45c038c766518a9da8b882c74fd",
-      "path": "source-notes/blog-anthropic-political-economy-multi-agent-governance.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f133414dcd33a45c038c766518a9da8b882c74fd/source-notes/blog-anthropic-political-economy-multi-agent-governance.md",
-      "detectedAt": "2026-12-11T17:59:47+00:00"
     }
   ],
-  "relevantCount": 1,
+  "relevantCount": 3,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

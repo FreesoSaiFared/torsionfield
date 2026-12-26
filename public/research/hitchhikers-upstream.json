@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "f024bb4f02e3903c1e13f8c30a218ea51d8cb393",
-  "previousSha": "5c9e3d4ad1e2509e7ab95b4c5e919e9218ddb9ae",
-  "checkedAt": "2026-12-25T07:36:17+00:00",
-  "sourceCommitAt": "2026-12-25T06:34:42Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/5c9e3d4ad1e2509e7ab95b4c5e919e9218ddb9ae...f024bb4f02e3903c1e13f8c30a218ea51d8cb393",
+  "upstreamSha": "cc67a18b7afc8f6ea33e20888ed63029a8f42229",
+  "previousSha": "f024bb4f02e3903c1e13f8c30a218ea51d8cb393",
+  "checkedAt": "2026-12-26T07:11:40+00:00",
+  "sourceCommitAt": "2026-12-26T06:31:20Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/f024bb4f02e3903c1e13f8c30a218ea51d8cb393...cc67a18b7afc8f6ea33e20888ed63029a8f42229",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f024bb4f02e3903c1e13f8c30a218ea51d8cb393/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/cc67a18b7afc8f6ea33e20888ed63029a8f42229/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -30,31 +30,55 @@
   ],
   "changed": [
     {
-      "atSha": "f024bb4f02e3903c1e13f8c30a218ea51d8cb393",
-      "path": "source-notes/blog-ghaw-agent-of-the-day-2026-12-24.md",
+      "atSha": "cc67a18b7afc8f6ea33e20888ed63029a8f42229",
+      "path": "source-notes/blog-openai-aws-reinvent-continuum-codex-remediation.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f024bb4f02e3903c1e13f8c30a218ea51d8cb393/source-notes/blog-ghaw-agent-of-the-day-2026-12-24.md",
-      "detectedAt": "2026-12-25T07:36:17+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/cc67a18b7afc8f6ea33e20888ed63029a8f42229/source-notes/blog-openai-aws-reinvent-continuum-codex-remediation.md",
+      "detectedAt": "2026-12-26T07:11:40+00:00"
     },
     {
-      "atSha": "f024bb4f02e3903c1e13f8c30a218ea51d8cb393",
-      "path": "source-notes/blog-vercel-mcp-ai-gateway-models.md",
+      "atSha": "cc67a18b7afc8f6ea33e20888ed63029a8f42229",
+      "path": "source-notes/failure-ghaw-issue-clustering-budget-exhaustion.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f024bb4f02e3903c1e13f8c30a218ea51d8cb393/source-notes/blog-vercel-mcp-ai-gateway-models.md",
-      "detectedAt": "2026-12-25T07:36:17+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/cc67a18b7afc8f6ea33e20888ed63029a8f42229/source-notes/failure-ghaw-issue-clustering-budget-exhaustion.md",
+      "detectedAt": "2026-12-26T07:11:40+00:00"
     },
     {
-      "atSha": "f024bb4f02e3903c1e13f8c30a218ea51d8cb393",
+      "atSha": "cc67a18b7afc8f6ea33e20888ed63029a8f42229",
       "path": "registry/trusted-feeds-state.json",
       "change": "modified",
       "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f024bb4f02e3903c1e13f8c30a218ea51d8cb393/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-25T07:36:17+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/cc67a18b7afc8f6ea33e20888ed63029a8f42229/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-26T07:11:40+00:00"
     }
   ],
   "events": [
+    {
+      "atSha": "cc67a18b7afc8f6ea33e20888ed63029a8f42229",
+      "path": "source-notes/blog-openai-aws-reinvent-continuum-codex-remediation.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/cc67a18b7afc8f6ea33e20888ed63029a8f42229/source-notes/blog-openai-aws-reinvent-continuum-codex-remediation.md",
+      "detectedAt": "2026-12-26T07:11:40+00:00"
+    },
+    {
+      "atSha": "cc67a18b7afc8f6ea33e20888ed63029a8f42229",
+      "path": "source-notes/failure-ghaw-issue-clustering-budget-exhaustion.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/cc67a18b7afc8f6ea33e20888ed63029a8f42229/source-notes/failure-ghaw-issue-clustering-budget-exhaustion.md",
+      "detectedAt": "2026-12-26T07:11:40+00:00"
+    },
+    {
+      "atSha": "cc67a18b7afc8f6ea33e20888ed63029a8f42229",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/cc67a18b7afc8f6ea33e20888ed63029a8f42229/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-26T07:11:40+00:00"
+    },
     {
       "atSha": "f024bb4f02e3903c1e13f8c30a218ea51d8cb393",
       "path": "source-notes/blog-ghaw-agent-of-the-day-2026-12-24.md",
@@ -670,30 +694,6 @@
       "priority": 60,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a069a9e4417d691194b4f0a3ec03b7238932c16d/registry/trusted-feeds-state.json",
       "detectedAt": "2026-12-13T14:58:59+00:00"
-    },
-    {
-      "atSha": "d7a9cd0b72b456bef38b705c4f4c6f9cb8a3ec5e",
-      "path": "source-notes/blog-openai-holiday-extras-codex-case-study.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/d7a9cd0b72b456bef38b705c4f4c6f9cb8a3ec5e/source-notes/blog-openai-holiday-extras-codex-case-study.md",
-      "detectedAt": "2026-12-13T01:30:49+00:00"
-    },
-    {
-      "atSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
-      "path": "source-notes/blog-google-run-ai-agents-on-kubernetes-with-ax.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/source-notes/blog-google-run-ai-agents-on-kubernetes-with-ax.md",
-      "detectedAt": "2026-12-12T09:25:38+00:00"
-    },
-    {
-      "atSha": "f1457002374f9c91ec155c58363af5b0dbd7fa9a",
-      "path": "source-notes/blog-thoughtworks-soni-mcp-code-mode-over-sdk.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f1457002374f9c91ec155c58363af5b0dbd7fa9a/source-notes/blog-thoughtworks-soni-mcp-code-mode-over-sdk.md",
-      "detectedAt": "2026-12-12T09:25:38+00:00"
     }
   ],
   "relevantCount": 3,

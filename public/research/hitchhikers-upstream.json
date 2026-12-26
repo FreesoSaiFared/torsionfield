@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "cc67a18b7afc8f6ea33e20888ed63029a8f42229",
-  "previousSha": "f024bb4f02e3903c1e13f8c30a218ea51d8cb393",
-  "checkedAt": "2026-12-26T07:11:40+00:00",
-  "sourceCommitAt": "2026-12-26T06:31:20Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/f024bb4f02e3903c1e13f8c30a218ea51d8cb393...cc67a18b7afc8f6ea33e20888ed63029a8f42229",
+  "upstreamSha": "f3e248713311e5047418ce349f5f4dfd9202707c",
+  "previousSha": "cc67a18b7afc8f6ea33e20888ed63029a8f42229",
+  "checkedAt": "2026-12-26T19:04:04+00:00",
+  "sourceCommitAt": "2026-12-26T15:22:09Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/cc67a18b7afc8f6ea33e20888ed63029a8f42229...f3e248713311e5047418ce349f5f4dfd9202707c",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/cc67a18b7afc8f6ea33e20888ed63029a8f42229/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f3e248713311e5047418ce349f5f4dfd9202707c/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -28,32 +28,7 @@
       "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities"
     }
   ],
-  "changed": [
-    {
-      "atSha": "cc67a18b7afc8f6ea33e20888ed63029a8f42229",
-      "path": "source-notes/blog-openai-aws-reinvent-continuum-codex-remediation.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/cc67a18b7afc8f6ea33e20888ed63029a8f42229/source-notes/blog-openai-aws-reinvent-continuum-codex-remediation.md",
-      "detectedAt": "2026-12-26T07:11:40+00:00"
-    },
-    {
-      "atSha": "cc67a18b7afc8f6ea33e20888ed63029a8f42229",
-      "path": "source-notes/failure-ghaw-issue-clustering-budget-exhaustion.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/cc67a18b7afc8f6ea33e20888ed63029a8f42229/source-notes/failure-ghaw-issue-clustering-budget-exhaustion.md",
-      "detectedAt": "2026-12-26T07:11:40+00:00"
-    },
-    {
-      "atSha": "cc67a18b7afc8f6ea33e20888ed63029a8f42229",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/cc67a18b7afc8f6ea33e20888ed63029a8f42229/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-26T07:11:40+00:00"
-    }
-  ],
+  "changed": [],
   "events": [
     {
       "atSha": "cc67a18b7afc8f6ea33e20888ed63029a8f42229",
@@ -696,7 +671,7 @@
       "detectedAt": "2026-12-13T14:58:59+00:00"
     }
   ],
-  "relevantCount": 3,
+  "relevantCount": 0,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

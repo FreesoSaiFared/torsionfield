@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "65734b2a607f4444817375a9aad60a865f97da80",
-  "previousSha": "f3e248713311e5047418ce349f5f4dfd9202707c",
-  "checkedAt": "2026-12-27T09:22:17+00:00",
-  "sourceCommitAt": "2026-12-27T09:08:32Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/f3e248713311e5047418ce349f5f4dfd9202707c...65734b2a607f4444817375a9aad60a865f97da80",
+  "upstreamSha": "4a6834c882b3db2e0d75533d29d5df3e94d9cf30",
+  "previousSha": "65734b2a607f4444817375a9aad60a865f97da80",
+  "checkedAt": "2026-12-27T16:35:02+00:00",
+  "sourceCommitAt": "2026-12-27T16:09:13Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/65734b2a607f4444817375a9aad60a865f97da80...4a6834c882b3db2e0d75533d29d5df3e94d9cf30",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/65734b2a607f4444817375a9aad60a865f97da80/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/4a6834c882b3db2e0d75533d29d5df3e94d9cf30/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -28,120 +28,7 @@
       "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities"
     }
   ],
-  "changed": [
-    {
-      "atSha": "65734b2a607f4444817375a9aad60a865f97da80",
-      "path": "source-notes/blog-anthropic-building-enterprise-agents.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/65734b2a607f4444817375a9aad60a865f97da80/source-notes/blog-anthropic-building-enterprise-agents.md",
-      "detectedAt": "2026-12-27T09:22:17+00:00"
-    },
-    {
-      "atSha": "65734b2a607f4444817375a9aad60a865f97da80",
-      "path": "source-notes/blog-anthropic-prompt-caching-everything.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/65734b2a607f4444817375a9aad60a865f97da80/source-notes/blog-anthropic-prompt-caching-everything.md",
-      "detectedAt": "2026-12-27T09:22:17+00:00"
-    },
-    {
-      "atSha": "65734b2a607f4444817375a9aad60a865f97da80",
-      "path": "source-notes/blog-anthropic-vlasenko-pm-agent-orchestration.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/65734b2a607f4444817375a9aad60a865f97da80/source-notes/blog-anthropic-vlasenko-pm-agent-orchestration.md",
-      "detectedAt": "2026-12-27T09:22:17+00:00"
-    },
-    {
-      "atSha": "65734b2a607f4444817375a9aad60a865f97da80",
-      "path": "source-notes/blog-cursor-continual-harness-improvement.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/65734b2a607f4444817375a9aad60a865f97da80/source-notes/blog-cursor-continual-harness-improvement.md",
-      "detectedAt": "2026-12-27T09:22:17+00:00"
-    },
-    {
-      "atSha": "65734b2a607f4444817375a9aad60a865f97da80",
-      "path": "source-notes/blog-latentspace-ainews-openai-skydive-realtime-computer-use.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/65734b2a607f4444817375a9aad60a865f97da80/source-notes/blog-latentspace-ainews-openai-skydive-realtime-computer-use.md",
-      "detectedAt": "2026-12-27T09:22:17+00:00"
-    },
-    {
-      "atSha": "65734b2a607f4444817375a9aad60a865f97da80",
-      "path": "source-notes/blog-simonwillison-datasette-io-built-on-datasette.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/65734b2a607f4444817375a9aad60a865f97da80/source-notes/blog-simonwillison-datasette-io-built-on-datasette.md",
-      "detectedAt": "2026-12-27T09:22:17+00:00"
-    },
-    {
-      "atSha": "65734b2a607f4444817375a9aad60a865f97da80",
-      "path": "source-notes/blog-simonwillison-deepseek-v4.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/65734b2a607f4444817375a9aad60a865f97da80/source-notes/blog-simonwillison-deepseek-v4.md",
-      "detectedAt": "2026-12-27T09:22:17+00:00"
-    },
-    {
-      "atSha": "65734b2a607f4444817375a9aad60a865f97da80",
-      "path": "source-notes/blog-simonwillison-gpt55-codex-plugin.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/65734b2a607f4444817375a9aad60a865f97da80/source-notes/blog-simonwillison-gpt55-codex-plugin.md",
-      "detectedAt": "2026-12-27T09:22:17+00:00"
-    },
-    {
-      "atSha": "65734b2a607f4444817375a9aad60a865f97da80",
-      "path": "source-notes/blog-simonwillison-liteparse-browser.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/65734b2a607f4444817375a9aad60a865f97da80/source-notes/blog-simonwillison-liteparse-browser.md",
-      "detectedAt": "2026-12-27T09:22:17+00:00"
-    },
-    {
-      "atSha": "65734b2a607f4444817375a9aad60a865f97da80",
-      "path": "source-notes/blog-simonwillison-llm031.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/65734b2a607f4444817375a9aad60a865f97da80/source-notes/blog-simonwillison-llm031.md",
-      "detectedAt": "2026-12-27T09:22:17+00:00"
-    },
-    {
-      "atSha": "65734b2a607f4444817375a9aad60a865f97da80",
-      "path": "source-notes/blog-simonwillison-safehttpx-evaluation.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/65734b2a607f4444817375a9aad60a865f97da80/source-notes/blog-simonwillison-safehttpx-evaluation.md",
-      "detectedAt": "2026-12-27T09:22:17+00:00"
-    },
-    {
-      "atSha": "65734b2a607f4444817375a9aad60a865f97da80",
-      "path": "source-notes/docs-ghaw-orchestration-patterns.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/65734b2a607f4444817375a9aad60a865f97da80/source-notes/docs-ghaw-orchestration-patterns.md",
-      "detectedAt": "2026-12-27T09:22:17+00:00"
-    },
-    {
-      "atSha": "65734b2a607f4444817375a9aad60a865f97da80",
-      "path": "source-notes/docs-ghaw-sharing-workflows.md",
-      "change": "modified",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/65734b2a607f4444817375a9aad60a865f97da80/source-notes/docs-ghaw-sharing-workflows.md",
-      "detectedAt": "2026-12-27T09:22:17+00:00"
-    },
-    {
-      "atSha": "65734b2a607f4444817375a9aad60a865f97da80",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/65734b2a607f4444817375a9aad60a865f97da80/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-27T09:22:17+00:00"
-    }
-  ],
+  "changed": [],
   "events": [
     {
       "atSha": "65734b2a607f4444817375a9aad60a865f97da80",
@@ -784,7 +671,7 @@
       "detectedAt": "2026-12-15T16:59:59+00:00"
     }
   ],
-  "relevantCount": 14,
+  "relevantCount": 0,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

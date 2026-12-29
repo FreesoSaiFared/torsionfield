@@ -36,8 +36,14 @@
       "status": "live"
     }
   ],
-  "updatedAt": "2026-12-28T14:28:23.236186+00:00",
+  "updatedAt": "2026-12-29T13:38:38.833920+00:00",
   "items": [
+    {
+      "source": "Unit 42",
+      "title": "Abuse With RMMs: The Needle in a Haystack",
+      "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+      "date": "2026-12-28T15:00:14+00:00"
+    },
     {
       "source": "Unit 42",
       "title": "2026 Wrapped: Unit 42 Insights Edition",
@@ -115,12 +121,6 @@
       "title": "What damage can you do with response header injection?",
       "url": "https://portswigger.net/research/response-header-injection",
       "date": "2026-12-17T13:56:31+00:00"
-    },
-    {
-      "source": "Unit 42",
-      "title": "The Future of OAuth Threats",
-      "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
-      "date": "2026-12-16T23:00:45+00:00"
     },
     {
       "source": "SentinelLABS",

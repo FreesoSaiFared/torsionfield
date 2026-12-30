@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "0ae1921faa62344ab07ee5f158ee6cb39612b472",
-  "previousSha": "8d288ac094723e0b1e8d8610e8ce628a2b08f942",
-  "checkedAt": "2026-12-29T09:57:52+00:00",
-  "sourceCommitAt": "2026-12-29T07:25:17Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/8d288ac094723e0b1e8d8610e8ce628a2b08f942...0ae1921faa62344ab07ee5f158ee6cb39612b472",
+  "upstreamSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
+  "previousSha": "0ae1921faa62344ab07ee5f158ee6cb39612b472",
+  "checkedAt": "2026-12-30T11:45:52+00:00",
+  "sourceCommitAt": "2026-12-30T07:25:12Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/0ae1921faa62344ab07ee5f158ee6cb39612b472...db2e05a81484a14ea78c6d91426ac7743d49a15b",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/0ae1921faa62344ab07ee5f158ee6cb39612b472/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/db2e05a81484a14ea78c6d91426ac7743d49a15b/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -30,31 +30,87 @@
   ],
   "changed": [
     {
-      "atSha": "0ae1921faa62344ab07ee5f158ee6cb39612b472",
-      "path": "source-notes/blog-latentspace-ainews-gpt-63-unshreds-paper-harness-effects.md",
+      "atSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
+      "path": "source-notes/blog-ghaw-agent-of-the-day-2026-12-29.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/0ae1921faa62344ab07ee5f158ee6cb39612b472/source-notes/blog-latentspace-ainews-gpt-63-unshreds-paper-harness-effects.md",
-      "detectedAt": "2026-12-29T09:57:52+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/db2e05a81484a14ea78c6d91426ac7743d49a15b/source-notes/blog-ghaw-agent-of-the-day-2026-12-29.md",
+      "detectedAt": "2026-12-30T11:45:52+00:00"
     },
     {
-      "atSha": "0ae1921faa62344ab07ee5f158ee6cb39612b472",
-      "path": "source-notes/blog-openai-leave-a-nest-dots-cio-case-study.md",
+      "atSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
+      "path": "source-notes/blog-openai-demand-for-frontier-intelligence.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/0ae1921faa62344ab07ee5f158ee6cb39612b472/source-notes/blog-openai-leave-a-nest-dots-cio-case-study.md",
-      "detectedAt": "2026-12-29T09:57:52+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/db2e05a81484a14ea78c6d91426ac7743d49a15b/source-notes/blog-openai-demand-for-frontier-intelligence.md",
+      "detectedAt": "2026-12-30T11:45:52+00:00"
     },
     {
-      "atSha": "0ae1921faa62344ab07ee5f158ee6cb39612b472",
+      "atSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
+      "path": "source-notes/blog-simonwillison-boris-cherny-software-singularity-quote.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/db2e05a81484a14ea78c6d91426ac7743d49a15b/source-notes/blog-simonwillison-boris-cherny-software-singularity-quote.md",
+      "detectedAt": "2026-12-30T11:45:52+00:00"
+    },
+    {
+      "atSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
+      "path": "source-notes/blog-simonwillison-datasette-edit.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/db2e05a81484a14ea78c6d91426ac7743d49a15b/source-notes/blog-simonwillison-datasette-edit.md",
+      "detectedAt": "2026-12-30T11:45:52+00:00"
+    },
+    {
+      "atSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
       "path": "registry/trusted-feeds-state.json",
       "change": "modified",
       "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/0ae1921faa62344ab07ee5f158ee6cb39612b472/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-29T09:57:52+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/db2e05a81484a14ea78c6d91426ac7743d49a15b/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-30T11:45:52+00:00"
     }
   ],
   "events": [
+    {
+      "atSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
+      "path": "source-notes/blog-ghaw-agent-of-the-day-2026-12-29.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/db2e05a81484a14ea78c6d91426ac7743d49a15b/source-notes/blog-ghaw-agent-of-the-day-2026-12-29.md",
+      "detectedAt": "2026-12-30T11:45:52+00:00"
+    },
+    {
+      "atSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
+      "path": "source-notes/blog-openai-demand-for-frontier-intelligence.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/db2e05a81484a14ea78c6d91426ac7743d49a15b/source-notes/blog-openai-demand-for-frontier-intelligence.md",
+      "detectedAt": "2026-12-30T11:45:52+00:00"
+    },
+    {
+      "atSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
+      "path": "source-notes/blog-simonwillison-boris-cherny-software-singularity-quote.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/db2e05a81484a14ea78c6d91426ac7743d49a15b/source-notes/blog-simonwillison-boris-cherny-software-singularity-quote.md",
+      "detectedAt": "2026-12-30T11:45:52+00:00"
+    },
+    {
+      "atSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
+      "path": "source-notes/blog-simonwillison-datasette-edit.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/db2e05a81484a14ea78c6d91426ac7743d49a15b/source-notes/blog-simonwillison-datasette-edit.md",
+      "detectedAt": "2026-12-30T11:45:52+00:00"
+    },
+    {
+      "atSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/db2e05a81484a14ea78c6d91426ac7743d49a15b/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-30T11:45:52+00:00"
+    },
     {
       "atSha": "0ae1921faa62344ab07ee5f158ee6cb39612b472",
       "path": "source-notes/blog-latentspace-ainews-gpt-63-unshreds-paper-harness-effects.md",
@@ -654,49 +710,9 @@
       "priority": 70,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/98797c06755059a200b4ff8cdfecb38f92c61707/source-notes/blog-simonwillison-gpt63-astra.md",
       "detectedAt": "2026-12-16T18:52:43+00:00"
-    },
-    {
-      "atSha": "ad59426f5435258f41199d8e0f807c0a115a3141",
-      "path": "CONTRADICTIONS.md",
-      "change": "modified",
-      "priority": 94,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/ad59426f5435258f41199d8e0f807c0a115a3141/CONTRADICTIONS.md",
-      "detectedAt": "2026-12-16T07:59:06+00:00"
-    },
-    {
-      "atSha": "ad59426f5435258f41199d8e0f807c0a115a3141",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/ad59426f5435258f41199d8e0f807c0a115a3141/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-16T07:59:06+00:00"
-    },
-    {
-      "atSha": "30f5f00bd2c9eca64bcf15cf7b280b0d3bc2b621",
-      "path": "source-notes/blog-anthropic-claude-enterprise-auto-model-router.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/30f5f00bd2c9eca64bcf15cf7b280b0d3bc2b621/source-notes/blog-anthropic-claude-enterprise-auto-model-router.md",
-      "detectedAt": "2026-12-15T16:59:59+00:00"
-    },
-    {
-      "atSha": "30f5f00bd2c9eca64bcf15cf7b280b0d3bc2b621",
-      "path": "source-notes/blog-anthropic-infrastructure-agent-build-production-ready-stack.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/30f5f00bd2c9eca64bcf15cf7b280b0d3bc2b621/source-notes/blog-anthropic-infrastructure-agent-build-production-ready-stack.md",
-      "detectedAt": "2026-12-15T16:59:59+00:00"
-    },
-    {
-      "atSha": "30f5f00bd2c9eca64bcf15cf7b280b0d3bc2b621",
-      "path": "source-notes/blog-google-ard-ai-catalog-discovery-with-trust.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/30f5f00bd2c9eca64bcf15cf7b280b0d3bc2b621/source-notes/blog-google-ard-ai-catalog-discovery-with-trust.md",
-      "detectedAt": "2026-12-15T16:59:59+00:00"
     }
   ],
-  "relevantCount": 3,
+  "relevantCount": 5,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

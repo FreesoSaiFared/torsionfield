@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
-  "previousSha": "0ae1921faa62344ab07ee5f158ee6cb39612b472",
-  "checkedAt": "2026-12-30T11:45:52+00:00",
-  "sourceCommitAt": "2026-12-30T07:25:12Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/0ae1921faa62344ab07ee5f158ee6cb39612b472...db2e05a81484a14ea78c6d91426ac7743d49a15b",
+  "upstreamSha": "a4b089743bb7776cbc12cc6c54bdba30ee9ea052",
+  "previousSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
+  "checkedAt": "2026-12-31T00:37:55+00:00",
+  "sourceCommitAt": "2026-12-31T00:05:37Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/db2e05a81484a14ea78c6d91426ac7743d49a15b...a4b089743bb7776cbc12cc6c54bdba30ee9ea052",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/db2e05a81484a14ea78c6d91426ac7743d49a15b/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a4b089743bb7776cbc12cc6c54bdba30ee9ea052/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -28,48 +28,7 @@
       "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities"
     }
   ],
-  "changed": [
-    {
-      "atSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
-      "path": "source-notes/blog-ghaw-agent-of-the-day-2026-12-29.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/db2e05a81484a14ea78c6d91426ac7743d49a15b/source-notes/blog-ghaw-agent-of-the-day-2026-12-29.md",
-      "detectedAt": "2026-12-30T11:45:52+00:00"
-    },
-    {
-      "atSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
-      "path": "source-notes/blog-openai-demand-for-frontier-intelligence.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/db2e05a81484a14ea78c6d91426ac7743d49a15b/source-notes/blog-openai-demand-for-frontier-intelligence.md",
-      "detectedAt": "2026-12-30T11:45:52+00:00"
-    },
-    {
-      "atSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
-      "path": "source-notes/blog-simonwillison-boris-cherny-software-singularity-quote.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/db2e05a81484a14ea78c6d91426ac7743d49a15b/source-notes/blog-simonwillison-boris-cherny-software-singularity-quote.md",
-      "detectedAt": "2026-12-30T11:45:52+00:00"
-    },
-    {
-      "atSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
-      "path": "source-notes/blog-simonwillison-datasette-edit.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/db2e05a81484a14ea78c6d91426ac7743d49a15b/source-notes/blog-simonwillison-datasette-edit.md",
-      "detectedAt": "2026-12-30T11:45:52+00:00"
-    },
-    {
-      "atSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/db2e05a81484a14ea78c6d91426ac7743d49a15b/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-30T11:45:52+00:00"
-    }
-  ],
+  "changed": [],
   "events": [
     {
       "atSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
@@ -712,7 +671,7 @@
       "detectedAt": "2026-12-16T18:52:43+00:00"
     }
   ],
-  "relevantCount": 5,
+  "relevantCount": 0,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

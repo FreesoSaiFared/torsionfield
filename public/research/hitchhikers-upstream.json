@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "e46651d4b868587632938f5e1abc868cb70d3c71",
-  "previousSha": "a4b089743bb7776cbc12cc6c54bdba30ee9ea052",
-  "checkedAt": "2026-12-31T07:20:17+00:00",
-  "sourceCommitAt": "2026-12-31T06:35:18Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/a4b089743bb7776cbc12cc6c54bdba30ee9ea052...e46651d4b868587632938f5e1abc868cb70d3c71",
+  "upstreamSha": "1e416cc3919160e06c7e7cf18414c04e6ae29a31",
+  "previousSha": "e46651d4b868587632938f5e1abc868cb70d3c71",
+  "checkedAt": "2026-12-31T15:41:05+00:00",
+  "sourceCommitAt": "2026-12-31T07:26:20Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/e46651d4b868587632938f5e1abc868cb70d3c71...1e416cc3919160e06c7e7cf18414c04e6ae29a31",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/e46651d4b868587632938f5e1abc868cb70d3c71/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/1e416cc3919160e06c7e7cf18414c04e6ae29a31/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -30,23 +30,39 @@
   ],
   "changed": [
     {
-      "atSha": "e46651d4b868587632938f5e1abc868cb70d3c71",
-      "path": "source-notes/blog-openai-intuit-nightfalcon-security-review.md",
+      "atSha": "1e416cc3919160e06c7e7cf18414c04e6ae29a31",
+      "path": "source-notes/blog-latentspace-ainews-gemini-titanium-cybersecurity.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/e46651d4b868587632938f5e1abc868cb70d3c71/source-notes/blog-openai-intuit-nightfalcon-security-review.md",
-      "detectedAt": "2026-12-31T07:20:17+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/1e416cc3919160e06c7e7cf18414c04e6ae29a31/source-notes/blog-latentspace-ainews-gemini-titanium-cybersecurity.md",
+      "detectedAt": "2026-12-31T15:41:05+00:00"
     },
     {
-      "atSha": "e46651d4b868587632938f5e1abc868cb70d3c71",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/e46651d4b868587632938f5e1abc868cb70d3c71/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-31T07:20:17+00:00"
+      "atSha": "1e416cc3919160e06c7e7cf18414c04e6ae29a31",
+      "path": "source-notes/blog-openai-how-we-measure-alignment.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/1e416cc3919160e06c7e7cf18414c04e6ae29a31/source-notes/blog-openai-how-we-measure-alignment.md",
+      "detectedAt": "2026-12-31T15:41:05+00:00"
     }
   ],
   "events": [
+    {
+      "atSha": "1e416cc3919160e06c7e7cf18414c04e6ae29a31",
+      "path": "source-notes/blog-latentspace-ainews-gemini-titanium-cybersecurity.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/1e416cc3919160e06c7e7cf18414c04e6ae29a31/source-notes/blog-latentspace-ainews-gemini-titanium-cybersecurity.md",
+      "detectedAt": "2026-12-31T15:41:05+00:00"
+    },
+    {
+      "atSha": "1e416cc3919160e06c7e7cf18414c04e6ae29a31",
+      "path": "source-notes/blog-openai-how-we-measure-alignment.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/1e416cc3919160e06c7e7cf18414c04e6ae29a31/source-notes/blog-openai-how-we-measure-alignment.md",
+      "detectedAt": "2026-12-31T15:41:05+00:00"
+    },
     {
       "atSha": "e46651d4b868587632938f5e1abc868cb70d3c71",
       "path": "source-notes/blog-openai-intuit-nightfalcon-security-review.md",
@@ -670,22 +686,6 @@
       "priority": 70,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f4ae8ad0504e9e95789b013755e76e874743001e/source-notes/blog-openai-gpt-6-2-astra-sol-launch.md",
       "detectedAt": "2026-12-17T07:08:29+00:00"
-    },
-    {
-      "atSha": "f4ae8ad0504e9e95789b013755e76e874743001e",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f4ae8ad0504e9e95789b013755e76e874743001e/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-17T07:08:29+00:00"
-    },
-    {
-      "atSha": "98797c06755059a200b4ff8cdfecb38f92c61707",
-      "path": "source-notes/blog-openai-first-phase-embedded-assessments.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/98797c06755059a200b4ff8cdfecb38f92c61707/source-notes/blog-openai-first-phase-embedded-assessments.md",
-      "detectedAt": "2026-12-16T18:52:43+00:00"
     }
   ],
   "relevantCount": 2,

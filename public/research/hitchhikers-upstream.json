@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "a4b089743bb7776cbc12cc6c54bdba30ee9ea052",
-  "previousSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
-  "checkedAt": "2026-12-31T00:37:55+00:00",
-  "sourceCommitAt": "2026-12-31T00:05:37Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/db2e05a81484a14ea78c6d91426ac7743d49a15b...a4b089743bb7776cbc12cc6c54bdba30ee9ea052",
+  "upstreamSha": "e46651d4b868587632938f5e1abc868cb70d3c71",
+  "previousSha": "a4b089743bb7776cbc12cc6c54bdba30ee9ea052",
+  "checkedAt": "2026-12-31T07:20:17+00:00",
+  "sourceCommitAt": "2026-12-31T06:35:18Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/a4b089743bb7776cbc12cc6c54bdba30ee9ea052...e46651d4b868587632938f5e1abc868cb70d3c71",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/a4b089743bb7776cbc12cc6c54bdba30ee9ea052/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/e46651d4b868587632938f5e1abc868cb70d3c71/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -28,8 +28,41 @@
       "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities"
     }
   ],
-  "changed": [],
+  "changed": [
+    {
+      "atSha": "e46651d4b868587632938f5e1abc868cb70d3c71",
+      "path": "source-notes/blog-openai-intuit-nightfalcon-security-review.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/e46651d4b868587632938f5e1abc868cb70d3c71/source-notes/blog-openai-intuit-nightfalcon-security-review.md",
+      "detectedAt": "2026-12-31T07:20:17+00:00"
+    },
+    {
+      "atSha": "e46651d4b868587632938f5e1abc868cb70d3c71",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/e46651d4b868587632938f5e1abc868cb70d3c71/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-31T07:20:17+00:00"
+    }
+  ],
   "events": [
+    {
+      "atSha": "e46651d4b868587632938f5e1abc868cb70d3c71",
+      "path": "source-notes/blog-openai-intuit-nightfalcon-security-review.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/e46651d4b868587632938f5e1abc868cb70d3c71/source-notes/blog-openai-intuit-nightfalcon-security-review.md",
+      "detectedAt": "2026-12-31T07:20:17+00:00"
+    },
+    {
+      "atSha": "e46651d4b868587632938f5e1abc868cb70d3c71",
+      "path": "registry/trusted-feeds-state.json",
+      "change": "modified",
+      "priority": 60,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/e46651d4b868587632938f5e1abc868cb70d3c71/registry/trusted-feeds-state.json",
+      "detectedAt": "2026-12-31T07:20:17+00:00"
+    },
     {
       "atSha": "db2e05a81484a14ea78c6d91426ac7743d49a15b",
       "path": "source-notes/blog-ghaw-agent-of-the-day-2026-12-29.md",
@@ -653,25 +686,9 @@
       "priority": 70,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/98797c06755059a200b4ff8cdfecb38f92c61707/source-notes/blog-openai-first-phase-embedded-assessments.md",
       "detectedAt": "2026-12-16T18:52:43+00:00"
-    },
-    {
-      "atSha": "98797c06755059a200b4ff8cdfecb38f92c61707",
-      "path": "source-notes/blog-simonwillison-datasette-graphql-agent.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/98797c06755059a200b4ff8cdfecb38f92c61707/source-notes/blog-simonwillison-datasette-graphql-agent.md",
-      "detectedAt": "2026-12-16T18:52:43+00:00"
-    },
-    {
-      "atSha": "98797c06755059a200b4ff8cdfecb38f92c61707",
-      "path": "source-notes/blog-simonwillison-gpt63-astra.md",
-      "change": "added",
-      "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/98797c06755059a200b4ff8cdfecb38f92c61707/source-notes/blog-simonwillison-gpt63-astra.md",
-      "detectedAt": "2026-12-16T18:52:43+00:00"
     }
   ],
-  "relevantCount": 0,
+  "relevantCount": 2,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }

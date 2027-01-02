@@ -3,14 +3,14 @@
   "source": "Hitchhiker's Guide to AI-Native Engineering",
   "upstreamRepo": "steveash/hitchhikers-guide-to-ai-native-engineering",
   "upstreamUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering",
-  "upstreamSha": "f29e6cacda8f59551ece5f8f3584315fd3a51606",
-  "previousSha": "f7ddf2af5e3c4d1fb5d0254022acc2ff07513e9c",
-  "checkedAt": "2027-01-02T07:06:00+00:00",
-  "sourceCommitAt": "2027-01-02T06:31:59Z",
-  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/f7ddf2af5e3c4d1fb5d0254022acc2ff07513e9c...f29e6cacda8f59551ece5f8f3584315fd3a51606",
+  "upstreamSha": "f8038faf08e76a32f083ec94bbb55c01bef37890",
+  "previousSha": "f29e6cacda8f59551ece5f8f3584315fd3a51606",
+  "checkedAt": "2027-01-02T14:24:38+00:00",
+  "sourceCommitAt": "2027-01-02T07:24:01Z",
+  "comparisonUrl": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/compare/f29e6cacda8f59551ece5f8f3584315fd3a51606...f8038faf08e76a32f083ec94bbb55c01bef37890",
   "trackedNote": {
     "path": "source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
-    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f29e6cacda8f59551ece5f8f3584315fd3a51606/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
+    "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f8038faf08e76a32f083ec94bbb55c01bef37890/source-notes/blog-simonwillison-aisi-gpt55-cyber.md",
     "primarySource": "https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities",
     "status": "secondary synthesis — verify primary evidence"
   },
@@ -30,23 +30,23 @@
   ],
   "changed": [
     {
-      "atSha": "f29e6cacda8f59551ece5f8f3584315fd3a51606",
-      "path": "source-notes/blog-ronacher-agents-dont-hallucinate.md",
+      "atSha": "f8038faf08e76a32f083ec94bbb55c01bef37890",
+      "path": "source-notes/blog-simonwillison-datasette-advent-calendar-retrospective.md",
       "change": "added",
       "priority": 70,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f29e6cacda8f59551ece5f8f3584315fd3a51606/source-notes/blog-ronacher-agents-dont-hallucinate.md",
-      "detectedAt": "2027-01-02T07:06:00+00:00"
-    },
-    {
-      "atSha": "f29e6cacda8f59551ece5f8f3584315fd3a51606",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f29e6cacda8f59551ece5f8f3584315fd3a51606/registry/trusted-feeds-state.json",
-      "detectedAt": "2027-01-02T07:06:00+00:00"
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f8038faf08e76a32f083ec94bbb55c01bef37890/source-notes/blog-simonwillison-datasette-advent-calendar-retrospective.md",
+      "detectedAt": "2027-01-02T14:24:38+00:00"
     }
   ],
   "events": [
+    {
+      "atSha": "f8038faf08e76a32f083ec94bbb55c01bef37890",
+      "path": "source-notes/blog-simonwillison-datasette-advent-calendar-retrospective.md",
+      "change": "added",
+      "priority": 70,
+      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/f8038faf08e76a32f083ec94bbb55c01bef37890/source-notes/blog-simonwillison-datasette-advent-calendar-retrospective.md",
+      "detectedAt": "2027-01-02T14:24:38+00:00"
+    },
     {
       "atSha": "f29e6cacda8f59551ece5f8f3584315fd3a51606",
       "path": "source-notes/blog-ronacher-agents-dont-hallucinate.md",
@@ -678,17 +678,9 @@
       "priority": 70,
       "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/81ef1000052730aa9d7c638839cf34bdfe3dc09d/source-notes/blog-openai-inside-the-codex-sandbox.md",
       "detectedAt": "2026-12-18T08:07:35+00:00"
-    },
-    {
-      "atSha": "81ef1000052730aa9d7c638839cf34bdfe3dc09d",
-      "path": "registry/trusted-feeds-state.json",
-      "change": "modified",
-      "priority": 60,
-      "url": "https://github.com/steveash/hitchhikers-guide-to-ai-native-engineering/blob/81ef1000052730aa9d7c638839cf34bdfe3dc09d/registry/trusted-feeds-state.json",
-      "detectedAt": "2026-12-18T08:07:35+00:00"
     }
   ],
-  "relevantCount": 2,
+  "relevantCount": 1,
   "reviewNeeded": false,
   "publicationPolicy": "Metadata and review leads only. No automatic claim acceptance."
 }
